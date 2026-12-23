@@ -1,0 +1,1116 @@
+id,day,actor,action,reason,state,owner
+AG-0001,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0001,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0001,2026-11-10,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0001,2026-11-11,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0002,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0002,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0002,2026-11-10,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0002,2026-11-11,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0003,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0003,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0003,2026-11-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0004,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0004,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0004,2026-11-10,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0004,2026-11-11,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0004,2026-11-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0005,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0005,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0005,2026-11-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0006,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0006,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0006,2026-11-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0007,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0007,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0007,2026-11-10,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0008,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0008,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0008,2026-11-10,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0008,2026-11-11,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0008,2026-11-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0009,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0009,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0009,2026-11-10,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0010,2026-11-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0010,2026-11-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0010,2026-11-10,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0010,2026-11-11,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0011,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0011,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0011,2026-11-11,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0012,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0012,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0012,2026-11-11,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0012,2026-11-12,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0013,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0013,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0013,2026-11-11,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0014,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0014,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0014,2026-11-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0014,2026-11-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0015,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0015,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0015,2026-11-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0015,2026-11-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0016,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0016,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0016,2026-11-11,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0016,2026-11-12,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0017,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0017,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0017,2026-11-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0017,2026-11-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0018,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0018,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0018,2026-11-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0018,2026-11-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0019,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0019,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0019,2026-11-11,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0019,2026-11-12,Analyst,Reopen,Quality review,Pending,Analyst
+AG-0019,2026-11-13,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0019,2026-11-14,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0020,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0020,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0020,2026-11-11,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0020,2026-11-12,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0020,2026-11-13,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0021,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0021,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0021,2026-11-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0021,2026-11-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0022,2026-11-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0022,2026-11-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0022,2026-11-11,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0023,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0023,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0023,2026-11-12,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0023,2026-11-13,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0024,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0024,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0024,2026-11-12,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0024,2026-11-13,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0024,2026-11-14,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0025,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0025,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0025,2026-11-12,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0025,2026-11-13,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0026,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0026,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0026,2026-11-12,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0026,2026-11-13,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0027,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0027,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0027,2026-11-12,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0028,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0028,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0028,2026-11-12,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0028,2026-11-13,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0029,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0029,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0029,2026-11-12,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0030,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0030,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0030,2026-11-12,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0030,2026-11-13,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0031,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0031,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0031,2026-11-12,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0032,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0032,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0032,2026-11-12,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0032,2026-11-13,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0033,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0033,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0033,2026-11-12,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0034,2026-11-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0034,2026-11-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0034,2026-11-12,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0035,2026-11-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0035,2026-11-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0035,2026-11-13,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0035,2026-11-14,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0036,2026-11-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0036,2026-11-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0036,2026-11-13,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0036,2026-11-14,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0037,2026-11-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0037,2026-11-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0037,2026-11-13,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0038,2026-11-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0038,2026-11-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0038,2026-11-13,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0038,2026-11-14,Analyst,Reopen,Quality review,Pending,Analyst
+AG-0038,2026-11-15,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0038,2026-11-16,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0039,2026-11-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0039,2026-11-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0039,2026-11-13,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0039,2026-11-14,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0040,2026-11-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0040,2026-11-13,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0040,2026-11-14,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0040,2026-11-15,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0041,2026-11-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0041,2026-11-13,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0041,2026-11-14,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0041,2026-11-15,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0042,2026-11-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0042,2026-11-13,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0042,2026-11-14,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0043,2026-11-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0043,2026-11-13,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0043,2026-11-14,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0043,2026-11-15,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0044,2026-11-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0044,2026-11-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0044,2026-11-15,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0044,2026-11-16,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0045,2026-11-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0045,2026-11-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0045,2026-11-15,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0045,2026-11-16,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0046,2026-11-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0046,2026-11-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0046,2026-11-15,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0046,2026-11-16,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0047,2026-11-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0047,2026-11-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0047,2026-11-15,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0048,2026-11-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0048,2026-11-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0048,2026-11-15,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0048,2026-11-16,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0048,2026-11-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0049,2026-11-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0049,2026-11-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0049,2026-11-15,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0050,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0050,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0050,2026-11-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0050,2026-11-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0051,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0051,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0051,2026-11-16,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0052,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0052,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0052,2026-11-16,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0052,2026-11-17,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0053,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0053,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0053,2026-11-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0053,2026-11-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0054,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0054,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0054,2026-11-16,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0055,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0055,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0055,2026-11-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0055,2026-11-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0056,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0056,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0056,2026-11-16,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0056,2026-11-17,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0057,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0057,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0057,2026-11-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0057,2026-11-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0057,2026-11-18,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0057,2026-11-19,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0057,2026-11-20,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0058,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0058,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0058,2026-11-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0058,2026-11-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0059,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0059,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0059,2026-11-16,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0060,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0060,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0060,2026-11-16,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0060,2026-11-17,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0060,2026-11-18,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0061,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0061,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0061,2026-11-16,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0062,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0062,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0062,2026-11-16,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0063,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0063,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0063,2026-11-16,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0064,2026-11-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0064,2026-11-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0064,2026-11-16,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0064,2026-11-17,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0065,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0065,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0065,2026-11-17,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0066,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0066,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0066,2026-11-17,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0067,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0067,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0067,2026-11-17,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0068,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0068,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0068,2026-11-17,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0068,2026-11-18,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0069,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0069,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0069,2026-11-17,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0070,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0070,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0070,2026-11-17,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0070,2026-11-18,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0071,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0071,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0071,2026-11-17,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0072,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0072,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0072,2026-11-17,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0072,2026-11-18,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0072,2026-11-19,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0073,2026-11-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0073,2026-11-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0073,2026-11-17,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0074,2026-11-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0074,2026-11-17,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0074,2026-11-18,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0074,2026-11-19,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0075,2026-11-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0075,2026-11-17,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0075,2026-11-18,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0076,2026-11-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0076,2026-11-17,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0076,2026-11-18,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0076,2026-11-19,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0076,2026-11-20,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0076,2026-11-21,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0076,2026-11-22,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0076,2026-11-23,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0077,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0077,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0077,2026-11-19,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0078,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0078,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0078,2026-11-19,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0079,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0079,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0079,2026-11-19,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0079,2026-11-20,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0080,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0080,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0080,2026-11-19,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0080,2026-11-20,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0081,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0081,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0081,2026-11-19,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0082,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0082,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0082,2026-11-19,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0082,2026-11-20,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0083,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0083,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0083,2026-11-19,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0083,2026-11-20,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0084,2026-11-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0084,2026-11-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0084,2026-11-19,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0084,2026-11-20,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0084,2026-11-21,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0085,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0085,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0085,2026-11-20,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0085,2026-11-21,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0086,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0086,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0086,2026-11-20,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0086,2026-11-21,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0087,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0087,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0087,2026-11-20,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0087,2026-11-21,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0088,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0088,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0088,2026-11-20,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0088,2026-11-21,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0088,2026-11-22,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0089,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0089,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0089,2026-11-20,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0090,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0090,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0090,2026-11-20,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0090,2026-11-21,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0091,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0091,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0091,2026-11-20,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0091,2026-11-21,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0092,2026-11-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0092,2026-11-19,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0092,2026-11-20,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0092,2026-11-21,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0093,2026-11-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0093,2026-11-20,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0093,2026-11-21,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0093,2026-11-22,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0094,2026-11-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0094,2026-11-20,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0094,2026-11-21,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0095,2026-11-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0095,2026-11-20,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0095,2026-11-21,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0095,2026-11-22,Analyst,Reopen,Quality review,Pending,Analyst
+AG-0095,2026-11-23,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0095,2026-11-24,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0096,2026-11-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0096,2026-11-20,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0096,2026-11-21,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0096,2026-11-22,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0096,2026-11-23,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0097,2026-11-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0097,2026-11-20,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0097,2026-11-21,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0097,2026-11-22,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0098,2026-11-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0098,2026-11-20,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0098,2026-11-21,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0099,2026-11-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0099,2026-11-20,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0099,2026-11-21,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0099,2026-11-22,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0100,2026-11-21,Intake,Open,Pattern match,Pending,Unassigned
+AG-0100,2026-11-21,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0100,2026-11-22,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0100,2026-11-23,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0101,2026-11-21,Intake,Open,Pattern match,Pending,Unassigned
+AG-0101,2026-11-21,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0101,2026-11-22,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0102,2026-11-21,Intake,Open,Pattern match,Pending,Unassigned
+AG-0102,2026-11-21,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0102,2026-11-22,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0102,2026-11-23,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0103,2026-11-21,Intake,Open,Pattern match,Pending,Unassigned
+AG-0103,2026-11-21,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0103,2026-11-22,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0104,2026-11-21,Intake,Open,Pattern match,Pending,Unassigned
+AG-0104,2026-11-21,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0104,2026-11-22,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0104,2026-11-23,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0105,2026-11-21,Intake,Open,Pattern match,Pending,Unassigned
+AG-0105,2026-11-21,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0105,2026-11-22,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0105,2026-11-23,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0106,2026-11-21,Intake,Open,Pattern match,Pending,Unassigned
+AG-0106,2026-11-21,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0106,2026-11-22,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0107,2026-11-22,Intake,Open,Pattern match,Pending,Unassigned
+AG-0107,2026-11-22,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0107,2026-11-23,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0107,2026-11-24,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0108,2026-11-22,Intake,Open,Pattern match,Pending,Unassigned
+AG-0108,2026-11-22,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0108,2026-11-23,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0108,2026-11-24,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0109,2026-11-22,Intake,Open,Pattern match,Pending,Unassigned
+AG-0109,2026-11-22,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0109,2026-11-23,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0109,2026-11-24,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0110,2026-11-22,Intake,Open,Pattern match,Pending,Unassigned
+AG-0110,2026-11-22,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0110,2026-11-23,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0110,2026-11-24,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0111,2026-11-22,Intake,Open,Pattern match,Pending,Unassigned
+AG-0111,2026-11-22,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0111,2026-11-23,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0112,2026-11-22,Intake,Open,Pattern match,Pending,Unassigned
+AG-0112,2026-11-22,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0112,2026-11-23,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0112,2026-11-24,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0113,2026-11-23,Intake,Open,Pattern match,Pending,Unassigned
+AG-0113,2026-11-23,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0113,2026-11-24,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0114,2026-11-23,Intake,Open,Pattern match,Pending,Unassigned
+AG-0114,2026-11-23,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0114,2026-11-24,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0114,2026-11-25,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0114,2026-11-26,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0114,2026-11-27,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0114,2026-11-28,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0115,2026-11-23,Intake,Open,Pattern match,Pending,Unassigned
+AG-0115,2026-11-23,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0115,2026-11-24,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0115,2026-11-25,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0116,2026-11-23,Intake,Open,Pattern match,Pending,Unassigned
+AG-0116,2026-11-23,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0116,2026-11-24,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0116,2026-11-25,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0117,2026-11-23,Intake,Open,Pattern match,Pending,Unassigned
+AG-0117,2026-11-23,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0117,2026-11-24,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0117,2026-11-25,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0118,2026-11-23,Intake,Open,Pattern match,Pending,Unassigned
+AG-0118,2026-11-23,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0118,2026-11-24,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0119,2026-11-24,Intake,Open,Pattern match,Pending,Unassigned
+AG-0119,2026-11-24,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0119,2026-11-25,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0120,2026-11-24,Intake,Open,Pattern match,Pending,Unassigned
+AG-0120,2026-11-24,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0120,2026-11-25,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0120,2026-11-26,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0120,2026-11-27,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0121,2026-11-24,Intake,Open,Pattern match,Pending,Unassigned
+AG-0121,2026-11-24,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0121,2026-11-25,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0122,2026-11-24,Intake,Open,Pattern match,Pending,Unassigned
+AG-0122,2026-11-24,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0122,2026-11-25,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0122,2026-11-26,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0123,2026-11-24,Intake,Open,Pattern match,Pending,Unassigned
+AG-0123,2026-11-24,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0123,2026-11-25,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0123,2026-11-26,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0124,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0124,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0124,2026-11-26,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0124,2026-11-27,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0125,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0125,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0125,2026-11-26,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0126,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0126,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0126,2026-11-26,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0127,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0127,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0127,2026-11-26,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0127,2026-11-27,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0128,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0128,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0128,2026-11-26,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0128,2026-11-27,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0128,2026-11-28,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0129,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0129,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0129,2026-11-26,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0130,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0130,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0130,2026-11-26,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0130,2026-11-27,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0131,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0131,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0131,2026-11-26,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0132,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0132,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0132,2026-11-26,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0132,2026-11-27,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0133,2026-11-25,Intake,Open,Pattern match,Pending,Unassigned
+AG-0133,2026-11-25,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0133,2026-11-26,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0133,2026-11-27,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0133,2026-11-28,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0133,2026-11-29,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0133,2026-11-30,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0134,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0134,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0134,2026-11-27,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0134,2026-11-28,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0135,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0135,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0135,2026-11-27,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0135,2026-11-28,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0136,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0136,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0136,2026-11-27,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0136,2026-11-28,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0137,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0137,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0137,2026-11-27,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0137,2026-11-28,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0138,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0138,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0138,2026-11-27,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0139,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0139,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0139,2026-11-27,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0140,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0140,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0140,2026-11-27,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0140,2026-11-28,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0141,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0141,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0141,2026-11-27,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0142,2026-11-26,Intake,Open,Pattern match,Pending,Unassigned
+AG-0142,2026-11-26,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0142,2026-11-27,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0142,2026-11-28,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0143,2026-11-27,Intake,Open,Pattern match,Pending,Unassigned
+AG-0143,2026-11-27,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0143,2026-11-28,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0144,2026-11-27,Intake,Open,Pattern match,Pending,Unassigned
+AG-0144,2026-11-27,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0144,2026-11-28,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0144,2026-11-29,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0144,2026-11-30,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0145,2026-11-27,Intake,Open,Pattern match,Pending,Unassigned
+AG-0145,2026-11-27,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0145,2026-11-28,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0146,2026-11-27,Intake,Open,Pattern match,Pending,Unassigned
+AG-0146,2026-11-27,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0146,2026-11-28,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0147,2026-11-27,Intake,Open,Pattern match,Pending,Unassigned
+AG-0147,2026-11-27,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0147,2026-11-28,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0148,2026-11-27,Intake,Open,Pattern match,Pending,Unassigned
+AG-0148,2026-11-27,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0148,2026-11-28,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0148,2026-11-29,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0148,2026-11-30,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0149,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0149,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0149,2026-11-29,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0149,2026-11-30,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0150,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0150,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0150,2026-11-29,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0150,2026-11-30,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0151,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0151,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0151,2026-11-29,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0152,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0152,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0152,2026-11-29,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0152,2026-11-30,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0152,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0152,2026-12-02,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0152,2026-12-03,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0152,2026-12-04,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0153,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0153,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0153,2026-11-29,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0154,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0154,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0154,2026-11-29,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0155,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0155,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0155,2026-11-29,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0156,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0156,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0156,2026-11-29,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0156,2026-11-30,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0156,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0157,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0157,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0157,2026-11-29,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0157,2026-11-30,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0158,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0158,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0158,2026-11-29,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0158,2026-11-30,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0159,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0159,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0159,2026-11-29,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0160,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0160,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0160,2026-11-29,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0160,2026-11-30,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0160,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0161,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0161,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0161,2026-11-29,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0162,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0162,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0162,2026-11-29,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0162,2026-11-30,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0163,2026-11-28,Intake,Open,Pattern match,Pending,Unassigned
+AG-0163,2026-11-28,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0163,2026-11-29,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0164,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0164,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0164,2026-11-30,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0164,2026-12-01,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0165,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0165,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0165,2026-11-30,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0166,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0166,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0166,2026-11-30,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0166,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0167,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0167,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0167,2026-11-30,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0167,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0168,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0168,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0168,2026-11-30,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0168,2026-12-01,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0168,2026-12-02,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0169,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0169,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0169,2026-11-30,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0170,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0170,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0170,2026-11-30,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0170,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0171,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0171,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0171,2026-11-30,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0171,2026-12-01,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0171,2026-12-02,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0171,2026-12-03,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0172,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0172,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0172,2026-11-30,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0172,2026-12-01,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0173,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0173,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0173,2026-11-30,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0173,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0174,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0174,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0174,2026-11-30,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0174,2026-12-01,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0175,2026-11-29,Intake,Open,Pattern match,Pending,Unassigned
+AG-0175,2026-11-29,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0175,2026-11-30,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0176,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0176,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0176,2026-12-01,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0176,2026-12-02,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0177,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0177,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0177,2026-12-01,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0178,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0178,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0178,2026-12-01,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0178,2026-12-02,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0179,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0179,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0179,2026-12-01,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0179,2026-12-02,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0180,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0180,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0180,2026-12-01,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0180,2026-12-02,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0181,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0181,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0181,2026-12-01,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0182,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0182,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0182,2026-12-01,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0182,2026-12-02,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0183,2026-11-30,Intake,Open,Pattern match,Pending,Unassigned
+AG-0183,2026-11-30,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0183,2026-12-01,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0184,2026-12-01,Intake,Open,Pattern match,Pending,Unassigned
+AG-0184,2026-12-01,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0184,2026-12-02,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0184,2026-12-03,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0185,2026-12-01,Intake,Open,Pattern match,Pending,Unassigned
+AG-0185,2026-12-01,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0185,2026-12-02,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0186,2026-12-01,Intake,Open,Pattern match,Pending,Unassigned
+AG-0186,2026-12-01,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0186,2026-12-02,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0187,2026-12-01,Intake,Open,Pattern match,Pending,Unassigned
+AG-0187,2026-12-01,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0187,2026-12-02,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0187,2026-12-03,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0188,2026-12-02,Intake,Open,Pattern match,Pending,Unassigned
+AG-0188,2026-12-02,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0188,2026-12-03,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0188,2026-12-04,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0188,2026-12-05,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0189,2026-12-02,Intake,Open,Pattern match,Pending,Unassigned
+AG-0189,2026-12-02,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0189,2026-12-03,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0190,2026-12-02,Intake,Open,Pattern match,Pending,Unassigned
+AG-0190,2026-12-02,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0190,2026-12-03,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0190,2026-12-04,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0190,2026-12-05,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0190,2026-12-06,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0191,2026-12-02,Intake,Open,Pattern match,Pending,Unassigned
+AG-0191,2026-12-02,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0191,2026-12-03,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0191,2026-12-04,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0192,2026-12-02,Intake,Open,Pattern match,Pending,Unassigned
+AG-0192,2026-12-02,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0192,2026-12-03,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0192,2026-12-04,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0193,2026-12-02,Intake,Open,Pattern match,Pending,Unassigned
+AG-0193,2026-12-02,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0193,2026-12-03,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0193,2026-12-04,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0194,2026-12-02,Intake,Open,Pattern match,Pending,Unassigned
+AG-0194,2026-12-02,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0194,2026-12-03,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0195,2026-12-03,Intake,Open,Pattern match,Pending,Unassigned
+AG-0195,2026-12-03,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0195,2026-12-04,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0196,2026-12-03,Intake,Open,Pattern match,Pending,Unassigned
+AG-0196,2026-12-03,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0196,2026-12-04,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0196,2026-12-05,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0196,2026-12-06,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0197,2026-12-03,Intake,Open,Pattern match,Pending,Unassigned
+AG-0197,2026-12-03,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0197,2026-12-04,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0198,2026-12-03,Intake,Open,Pattern match,Pending,Unassigned
+AG-0198,2026-12-03,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0198,2026-12-04,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0198,2026-12-05,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0199,2026-12-03,Intake,Open,Pattern match,Pending,Unassigned
+AG-0199,2026-12-03,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0199,2026-12-04,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0200,2026-12-04,Intake,Open,Pattern match,Pending,Unassigned
+AG-0200,2026-12-04,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0200,2026-12-05,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0200,2026-12-06,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0200,2026-12-07,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0201,2026-12-04,Intake,Open,Pattern match,Pending,Unassigned
+AG-0201,2026-12-04,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0201,2026-12-05,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0201,2026-12-06,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0202,2026-12-04,Intake,Open,Pattern match,Pending,Unassigned
+AG-0202,2026-12-04,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0202,2026-12-05,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0203,2026-12-04,Intake,Open,Pattern match,Pending,Unassigned
+AG-0203,2026-12-04,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0203,2026-12-05,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0203,2026-12-06,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0204,2026-12-04,Intake,Open,Pattern match,Pending,Unassigned
+AG-0204,2026-12-04,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0204,2026-12-05,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0204,2026-12-06,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0205,2026-12-04,Intake,Open,Pattern match,Pending,Unassigned
+AG-0205,2026-12-04,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0205,2026-12-05,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0206,2026-12-05,Intake,Open,Pattern match,Pending,Unassigned
+AG-0206,2026-12-05,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0206,2026-12-06,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0206,2026-12-07,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0207,2026-12-05,Intake,Open,Pattern match,Pending,Unassigned
+AG-0207,2026-12-05,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0207,2026-12-06,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0208,2026-12-05,Intake,Open,Pattern match,Pending,Unassigned
+AG-0208,2026-12-05,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0208,2026-12-06,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0208,2026-12-07,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0208,2026-12-08,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0209,2026-12-05,Intake,Open,Pattern match,Pending,Unassigned
+AG-0209,2026-12-05,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0209,2026-12-06,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0209,2026-12-07,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0209,2026-12-08,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0209,2026-12-09,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0209,2026-12-10,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0210,2026-12-05,Intake,Open,Pattern match,Pending,Unassigned
+AG-0210,2026-12-05,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0210,2026-12-06,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0211,2026-12-05,Intake,Open,Pattern match,Pending,Unassigned
+AG-0211,2026-12-05,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0211,2026-12-06,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0212,2026-12-05,Intake,Open,Pattern match,Pending,Unassigned
+AG-0212,2026-12-05,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0212,2026-12-06,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0212,2026-12-07,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0212,2026-12-08,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0213,2026-12-06,Intake,Open,Pattern match,Pending,Unassigned
+AG-0213,2026-12-06,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0213,2026-12-07,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0213,2026-12-08,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0214,2026-12-06,Intake,Open,Pattern match,Pending,Unassigned
+AG-0214,2026-12-06,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0214,2026-12-07,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0214,2026-12-08,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0215,2026-12-06,Intake,Open,Pattern match,Pending,Unassigned
+AG-0215,2026-12-06,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0215,2026-12-07,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0215,2026-12-08,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0216,2026-12-06,Intake,Open,Pattern match,Pending,Unassigned
+AG-0216,2026-12-06,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0216,2026-12-07,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0216,2026-12-08,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0216,2026-12-09,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0217,2026-12-06,Intake,Open,Pattern match,Pending,Unassigned
+AG-0217,2026-12-06,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0217,2026-12-07,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0217,2026-12-08,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0218,2026-12-06,Intake,Open,Pattern match,Pending,Unassigned
+AG-0218,2026-12-06,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0218,2026-12-07,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0219,2026-12-06,Intake,Open,Pattern match,Pending,Unassigned
+AG-0219,2026-12-06,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0219,2026-12-07,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0219,2026-12-08,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0220,2026-12-07,Intake,Open,Pattern match,Pending,Unassigned
+AG-0220,2026-12-07,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0220,2026-12-08,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0220,2026-12-09,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0220,2026-12-10,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0221,2026-12-07,Intake,Open,Pattern match,Pending,Unassigned
+AG-0221,2026-12-07,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0221,2026-12-08,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0221,2026-12-09,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0222,2026-12-07,Intake,Open,Pattern match,Pending,Unassigned
+AG-0222,2026-12-07,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0222,2026-12-08,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0223,2026-12-07,Intake,Open,Pattern match,Pending,Unassigned
+AG-0223,2026-12-07,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0223,2026-12-08,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0223,2026-12-09,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0224,2026-12-07,Intake,Open,Pattern match,Pending,Unassigned
+AG-0224,2026-12-07,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0224,2026-12-08,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0224,2026-12-09,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0225,2026-12-07,Intake,Open,Pattern match,Pending,Unassigned
+AG-0225,2026-12-07,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0225,2026-12-08,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0226,2026-12-08,Intake,Open,Pattern match,Pending,Unassigned
+AG-0226,2026-12-08,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0226,2026-12-09,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0227,2026-12-08,Intake,Open,Pattern match,Pending,Unassigned
+AG-0227,2026-12-08,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0227,2026-12-09,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0227,2026-12-10,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0228,2026-12-08,Intake,Open,Pattern match,Pending,Unassigned
+AG-0228,2026-12-08,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0228,2026-12-09,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0228,2026-12-10,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0228,2026-12-11,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0228,2026-12-12,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0228,2026-12-13,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0228,2026-12-14,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0229,2026-12-08,Intake,Open,Pattern match,Pending,Unassigned
+AG-0229,2026-12-08,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0229,2026-12-09,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0230,2026-12-08,Intake,Open,Pattern match,Pending,Unassigned
+AG-0230,2026-12-08,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0230,2026-12-09,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0231,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0231,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0231,2026-12-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0232,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0232,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0232,2026-12-10,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0232,2026-12-11,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0232,2026-12-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0233,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0233,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0233,2026-12-10,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0234,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0234,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0234,2026-12-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0235,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0235,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0235,2026-12-10,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0235,2026-12-11,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0236,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0236,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0236,2026-12-10,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0236,2026-12-11,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0236,2026-12-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0237,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0237,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0237,2026-12-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0238,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0238,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0238,2026-12-10,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0238,2026-12-11,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0239,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0239,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0239,2026-12-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0240,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0240,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0240,2026-12-10,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0240,2026-12-11,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0240,2026-12-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0241,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0241,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0241,2026-12-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0242,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0242,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0242,2026-12-10,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0243,2026-12-09,Intake,Open,Pattern match,Pending,Unassigned
+AG-0243,2026-12-09,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0243,2026-12-10,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0243,2026-12-11,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0244,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0244,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0244,2026-12-11,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0244,2026-12-12,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0244,2026-12-13,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0245,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0245,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0245,2026-12-11,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0246,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0246,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0246,2026-12-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0246,2026-12-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0247,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0247,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0247,2026-12-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0247,2026-12-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0247,2026-12-13,Analyst,Reopen,New evidence,Pending,Analyst
+AG-0247,2026-12-14,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0247,2026-12-15,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0248,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0248,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0248,2026-12-11,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0248,2026-12-12,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0248,2026-12-13,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0249,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0249,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0249,2026-12-11,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0250,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0250,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0250,2026-12-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0250,2026-12-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0251,2026-12-10,Intake,Open,Pattern match,Pending,Unassigned
+AG-0251,2026-12-10,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0251,2026-12-11,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0251,2026-12-12,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0252,2026-12-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0252,2026-12-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0252,2026-12-12,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0252,2026-12-13,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0253,2026-12-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0253,2026-12-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0253,2026-12-12,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0254,2026-12-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0254,2026-12-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0254,2026-12-12,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0255,2026-12-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0255,2026-12-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0255,2026-12-12,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0256,2026-12-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0256,2026-12-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0256,2026-12-12,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0256,2026-12-13,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0256,2026-12-14,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0257,2026-12-11,Intake,Open,Pattern match,Pending,Unassigned
+AG-0257,2026-12-11,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0257,2026-12-12,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0258,2026-12-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0259,2026-12-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0259,2026-12-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0259,2026-12-13,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0260,2026-12-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0260,2026-12-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0260,2026-12-13,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0260,2026-12-14,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0261,2026-12-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0261,2026-12-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0261,2026-12-13,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0262,2026-12-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0262,2026-12-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0262,2026-12-13,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0263,2026-12-12,Intake,Open,Pattern match,Pending,Unassigned
+AG-0263,2026-12-12,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0263,2026-12-13,Analyst,Dismiss,Template example,Dismissed,Closed
+AG-0264,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0264,2026-12-13,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0264,2026-12-14,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0264,2026-12-15,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0264,2026-12-16,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0265,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0265,2026-12-13,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0265,2026-12-14,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0265,2026-12-15,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0266,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0267,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0267,2026-12-13,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0267,2026-12-14,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0267,2026-12-15,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0268,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0269,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0270,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0271,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0272,2026-12-13,Intake,Open,Pattern match,Pending,Unassigned
+AG-0273,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0274,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0275,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0275,2026-12-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0275,2026-12-15,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0276,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0276,2026-12-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0276,2026-12-15,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0276,2026-12-16,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0276,2026-12-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0277,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0277,2026-12-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0277,2026-12-15,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0277,2026-12-16,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0278,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0279,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0280,2026-12-14,Intake,Open,Pattern match,Pending,Unassigned
+AG-0280,2026-12-14,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0280,2026-12-15,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0280,2026-12-16,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0280,2026-12-17,Privacy lead,Resolve,Removal verified,Resolved,Closed
+AG-0281,2026-12-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0281,2026-12-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0281,2026-12-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0282,2026-12-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0283,2026-12-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0283,2026-12-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0283,2026-12-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0284,2026-12-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0284,2026-12-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0284,2026-12-16,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0284,2026-12-17,Privacy lead,Dismiss,Operational reference,Dismissed,Closed
+AG-0285,2026-12-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0285,2026-12-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0285,2026-12-16,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0286,2026-12-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0286,2026-12-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0286,2026-12-16,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0287,2026-12-15,Intake,Open,Pattern match,Pending,Unassigned
+AG-0287,2026-12-15,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0287,2026-12-16,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0288,2026-12-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0288,2026-12-16,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0288,2026-12-17,Analyst,Escalate,Second review required,Escalated,Privacy lead
+AG-0289,2026-12-16,Intake,Open,Pattern match,Pending,Unassigned
+AG-0290,2026-12-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0290,2026-12-17,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0290,2026-12-18,Analyst,Confirm,Identifier in context,Confirmed,Project owner
+AG-0291,2026-12-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0291,2026-12-17,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0292,2026-12-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0292,2026-12-17,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0292,2026-12-18,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0292,2026-12-19,Privacy lead,Dismiss,Template example,Dismissed,Closed
+AG-0293,2026-12-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0294,2026-12-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0295,2026-12-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0296,2026-12-17,Intake,Open,Pattern match,Pending,Unassigned
+AG-0296,2026-12-17,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0296,2026-12-18,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0296,2026-12-19,Privacy lead,Confirm,Identifier in context,Confirmed,Project owner
+AG-0297,2026-12-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0297,2026-12-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0298,2026-12-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0298,2026-12-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0298,2026-12-19,Analyst,Dismiss,Operational reference,Dismissed,Closed
+AG-0299,2026-12-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0300,2026-12-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0300,2026-12-18,Analyst,Assign,Accepted for review,Pending,Analyst
+AG-0300,2026-12-19,Analyst,Escalate,Context unclear,Escalated,Privacy lead
+AG-0301,2026-12-18,Intake,Open,Pattern match,Pending,Unassigned
+AG-0302,2026-12-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0303,2026-12-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0304,2026-12-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0305,2026-12-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0306,2026-12-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0307,2026-12-19,Intake,Open,Pattern match,Pending,Unassigned
+AG-0308,2026-12-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0309,2026-12-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0310,2026-12-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0311,2026-12-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0312,2026-12-20,Intake,Open,Pattern match,Pending,Unassigned
+AG-0313,2026-12-20,Intake,Open,Pattern match,Pending,Unassigned

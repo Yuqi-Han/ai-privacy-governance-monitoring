@@ -1,0 +1,169 @@
+day,project,team,status,scanned,alerts
+2026-12-20,Appeal drafts,Appeals,Complete,32,4
+2026-12-20,Benefit answers,Member services,Complete,48,1
+2026-12-20,Claims summaries,Payment integrity,Complete,34,1
+2026-12-20,Referral routing,Care coordination,Missing,N/A,N/A
+2026-12-19,Appeal drafts,Appeals,Complete,43,0
+2026-12-19,Benefit answers,Member services,Complete,40,3
+2026-12-19,Claims summaries,Payment integrity,Complete,57,0
+2026-12-19,Referral routing,Care coordination,Complete,54,3
+2026-12-18,Appeal drafts,Appeals,Complete,42,3
+2026-12-18,Benefit answers,Member services,Failed,N/A,N/A
+2026-12-18,Claims summaries,Payment integrity,Complete,34,1
+2026-12-18,Referral routing,Care coordination,Complete,43,1
+2026-12-17,Appeal drafts,Appeals,Complete,57,2
+2026-12-17,Benefit answers,Member services,Complete,63,4
+2026-12-17,Claims summaries,Payment integrity,Complete,42,0
+2026-12-17,Referral routing,Care coordination,Complete,28,1
+2026-12-16,Appeal drafts,Appeals,Complete,43,0
+2026-12-16,Benefit answers,Member services,Complete,59,2
+2026-12-16,Claims summaries,Payment integrity,Complete,48,0
+2026-12-16,Referral routing,Care coordination,Complete,34,0
+2026-12-15,Appeal drafts,Appeals,Complete,65,2
+2026-12-15,Benefit answers,Member services,Complete,45,1
+2026-12-15,Claims summaries,Payment integrity,Complete,63,2
+2026-12-15,Referral routing,Care coordination,Complete,49,2
+2026-12-14,Appeal drafts,Appeals,Complete,46,2
+2026-12-14,Benefit answers,Member services,Complete,29,1
+2026-12-14,Claims summaries,Payment integrity,Complete,45,4
+2026-12-14,Referral routing,Care coordination,Complete,50,1
+2026-12-13,Appeal drafts,Appeals,Complete,48,0
+2026-12-13,Benefit answers,Member services,Complete,66,4
+2026-12-13,Claims summaries,Payment integrity,Complete,60,2
+2026-12-13,Referral routing,Care coordination,Complete,61,3
+2026-12-12,Appeal drafts,Appeals,Complete,52,2
+2026-12-12,Benefit answers,Member services,Complete,48,2
+2026-12-12,Claims summaries,Payment integrity,Complete,44,1
+2026-12-12,Referral routing,Care coordination,Complete,31,1
+2026-12-11,Appeal drafts,Appeals,Complete,63,0
+2026-12-11,Benefit answers,Member services,Complete,58,4
+2026-12-11,Claims summaries,Payment integrity,Complete,36,1
+2026-12-11,Referral routing,Care coordination,Complete,33,1
+2026-12-10,Appeal drafts,Appeals,Complete,30,2
+2026-12-10,Benefit answers,Member services,Complete,50,2
+2026-12-10,Claims summaries,Payment integrity,Complete,32,2
+2026-12-10,Referral routing,Care coordination,Complete,65,2
+2026-12-09,Appeal drafts,Appeals,Complete,48,5
+2026-12-09,Benefit answers,Member services,Complete,36,2
+2026-12-09,Claims summaries,Payment integrity,Complete,43,2
+2026-12-09,Referral routing,Care coordination,Complete,65,4
+2026-12-08,Appeal drafts,Appeals,Complete,30,0
+2026-12-08,Benefit answers,Member services,Complete,36,0
+2026-12-08,Claims summaries,Payment integrity,Complete,36,2
+2026-12-08,Referral routing,Care coordination,Complete,47,3
+2026-12-07,Appeal drafts,Appeals,Complete,30,3
+2026-12-07,Benefit answers,Member services,Complete,39,1
+2026-12-07,Claims summaries,Payment integrity,Complete,52,0
+2026-12-07,Referral routing,Care coordination,Complete,45,2
+2026-12-06,Appeal drafts,Appeals,Complete,65,5
+2026-12-06,Benefit answers,Member services,Complete,44,1
+2026-12-06,Claims summaries,Payment integrity,Complete,49,1
+2026-12-06,Referral routing,Care coordination,Complete,66,0
+2026-12-05,Appeal drafts,Appeals,Complete,61,2
+2026-12-05,Benefit answers,Member services,Complete,42,2
+2026-12-05,Claims summaries,Payment integrity,Complete,46,2
+2026-12-05,Referral routing,Care coordination,Complete,51,1
+2026-12-04,Appeal drafts,Appeals,Complete,32,0
+2026-12-04,Benefit answers,Member services,Complete,52,5
+2026-12-04,Claims summaries,Payment integrity,Complete,43,0
+2026-12-04,Referral routing,Care coordination,Complete,49,1
+2026-12-03,Appeal drafts,Appeals,Complete,61,1
+2026-12-03,Benefit answers,Member services,Complete,54,0
+2026-12-03,Claims summaries,Payment integrity,Complete,47,3
+2026-12-03,Referral routing,Care coordination,Complete,48,1
+2026-12-02,Appeal drafts,Appeals,Complete,28,1
+2026-12-02,Benefit answers,Member services,Complete,65,2
+2026-12-02,Claims summaries,Payment integrity,Complete,62,3
+2026-12-02,Referral routing,Care coordination,Complete,45,1
+2026-12-01,Appeal drafts,Appeals,Missing,N/A,N/A
+2026-12-01,Benefit answers,Member services,Complete,62,1
+2026-12-01,Claims summaries,Payment integrity,Complete,48,2
+2026-12-01,Referral routing,Care coordination,Complete,39,1
+2026-11-30,Appeal drafts,Appeals,Complete,56,0
+2026-11-30,Benefit answers,Member services,Complete,33,2
+2026-11-30,Claims summaries,Payment integrity,Complete,67,5
+2026-11-30,Referral routing,Care coordination,Complete,28,1
+2026-11-29,Appeal drafts,Appeals,Complete,48,1
+2026-11-29,Benefit answers,Member services,Complete,46,4
+2026-11-29,Claims summaries,Payment integrity,Complete,41,4
+2026-11-29,Referral routing,Care coordination,Complete,55,3
+2026-11-28,Appeal drafts,Appeals,Complete,62,4
+2026-11-28,Benefit answers,Member services,Complete,52,2
+2026-11-28,Claims summaries,Payment integrity,Complete,31,3
+2026-11-28,Referral routing,Care coordination,Complete,65,6
+2026-11-27,Appeal drafts,Appeals,Complete,57,1
+2026-11-27,Benefit answers,Member services,Complete,56,1
+2026-11-27,Claims summaries,Payment integrity,Complete,60,2
+2026-11-27,Referral routing,Care coordination,Complete,62,2
+2026-11-26,Appeal drafts,Appeals,Complete,46,3
+2026-11-26,Benefit answers,Member services,Complete,66,4
+2026-11-26,Claims summaries,Payment integrity,Complete,65,0
+2026-11-26,Referral routing,Care coordination,Complete,61,2
+2026-11-25,Appeal drafts,Appeals,Complete,63,5
+2026-11-25,Benefit answers,Member services,Complete,52,3
+2026-11-25,Claims summaries,Payment integrity,Complete,28,0
+2026-11-25,Referral routing,Care coordination,Complete,39,2
+2026-11-24,Appeal drafts,Appeals,Complete,39,1
+2026-11-24,Benefit answers,Member services,Complete,64,2
+2026-11-24,Claims summaries,Payment integrity,Complete,37,2
+2026-11-24,Referral routing,Care coordination,Complete,53,0
+2026-11-23,Appeal drafts,Appeals,Complete,65,1
+2026-11-23,Benefit answers,Member services,Complete,48,1
+2026-11-23,Claims summaries,Payment integrity,Complete,58,2
+2026-11-23,Referral routing,Care coordination,Complete,35,2
+2026-11-22,Appeal drafts,Appeals,Complete,38,1
+2026-11-22,Benefit answers,Member services,Complete,64,2
+2026-11-22,Claims summaries,Payment integrity,Complete,31,1
+2026-11-22,Referral routing,Care coordination,Complete,53,2
+2026-11-21,Appeal drafts,Appeals,Complete,44,0
+2026-11-21,Benefit answers,Member services,Complete,46,3
+2026-11-21,Claims summaries,Payment integrity,Complete,65,1
+2026-11-21,Referral routing,Care coordination,Complete,62,3
+2026-11-20,Appeal drafts,Appeals,Complete,33,3
+2026-11-20,Benefit answers,Member services,Complete,39,3
+2026-11-20,Claims summaries,Payment integrity,Complete,58,0
+2026-11-20,Referral routing,Care coordination,Complete,35,1
+2026-11-19,Appeal drafts,Appeals,Complete,54,1
+2026-11-19,Benefit answers,Member services,Complete,57,1
+2026-11-19,Claims summaries,Payment integrity,Complete,58,3
+2026-11-19,Referral routing,Care coordination,Complete,31,3
+2026-11-18,Appeal drafts,Appeals,Complete,64,3
+2026-11-18,Benefit answers,Member services,Complete,30,1
+2026-11-18,Claims summaries,Payment integrity,Complete,42,3
+2026-11-18,Referral routing,Care coordination,Complete,55,1
+2026-11-17,Appeal drafts,Appeals,Complete,65,0
+2026-11-17,Benefit answers,Member services,Complete,29,2
+2026-11-17,Claims summaries,Payment integrity,Complete,31,1
+2026-11-17,Referral routing,Care coordination,Complete,44,0
+2026-11-16,Appeal drafts,Appeals,Complete,52,4
+2026-11-16,Benefit answers,Member services,Complete,33,2
+2026-11-16,Claims summaries,Payment integrity,Failed,N/A,N/A
+2026-11-16,Referral routing,Care coordination,Complete,39,3
+2026-11-15,Appeal drafts,Appeals,Complete,46,6
+2026-11-15,Benefit answers,Member services,Complete,68,3
+2026-11-15,Claims summaries,Payment integrity,Complete,52,3
+2026-11-15,Referral routing,Care coordination,Complete,63,3
+2026-11-14,Appeal drafts,Appeals,Complete,57,2
+2026-11-14,Benefit answers,Member services,Complete,29,0
+2026-11-14,Claims summaries,Payment integrity,Complete,58,2
+2026-11-14,Referral routing,Care coordination,Complete,37,2
+2026-11-13,Appeal drafts,Appeals,Complete,52,1
+2026-11-13,Benefit answers,Member services,Complete,45,0
+2026-11-13,Claims summaries,Payment integrity,Complete,52,2
+2026-11-13,Referral routing,Care coordination,Complete,44,1
+2026-11-12,Appeal drafts,Appeals,Complete,56,2
+2026-11-12,Benefit answers,Member services,Complete,39,2
+2026-11-12,Claims summaries,Payment integrity,Complete,46,1
+2026-11-12,Referral routing,Care coordination,Complete,33,0
+2026-11-11,Appeal drafts,Appeals,Complete,39,4
+2026-11-11,Benefit answers,Member services,Complete,46,1
+2026-11-11,Claims summaries,Payment integrity,Complete,48,3
+2026-11-11,Referral routing,Care coordination,Complete,55,4
+2026-11-10,Appeal drafts,Appeals,Complete,52,2
+2026-11-10,Benefit answers,Member services,Complete,67,4
+2026-11-10,Claims summaries,Payment integrity,Complete,54,2
+2026-11-10,Referral routing,Care coordination,Complete,66,4
+2026-11-09,Appeal drafts,Appeals,Complete,55,2
+2026-11-09,Benefit answers,Member services,Complete,68,6
+2026-11-09,Claims summaries,Payment integrity,Complete,62,2
+2026-11-09,Referral routing,Care coordination,Complete,35,0
