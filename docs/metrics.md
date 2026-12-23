@@ -1,28 +1,32 @@
-# Data model and interpretation
+# Measurement guide
 
-The simulation covers November 9 through December 20, 2026, inclusive. Each of four workflows expects one batch a day. The clock stays on December 20 for interactive decisions so every run has the same baseline. Within a case, the event sequence breaks ties on the same day.
+The public simulation spans November 9 through December 21, 2026. The first 42 days come from a deterministic fixture. Day 43 comes from a CSV. The maximum scheduled day is the simulation clock. Actions on one day are ordered by event sequence. The clock has calendar-day precision.
 
-## Counting rules
+## Three distinct dates
 
-| Measure | Definition |
+- Scheduled day identifies an expected batch within a workflow. The cohort reports group by this date. Late recovery can revise prior cohort totals.
+- Receipt day is when an alert enters the review queue. Its age is the current simulation day minus the receipt day, including time before any reopening.
+- Event day tracks an action. Daily balances use these dates. A late arrival cannot create work in an earlier balance.
+
+## Operational measures
+
+| Metric | Calculation |
 | --- | --- |
-| Coverage | 164 completed scans divided by 168 scheduled batches. Two failures and two missing arrivals remain visible. |
-| Clear batches | 27 completed scans with zero rule matches. A clear scan offers no assurance about undetected signals. |
-| Open | Pending, escalated or confirmed. Confirmed cases stay open until remediation is verified. |
-| Undecided | Pending or escalated. Reopening returns a case to pending. |
-| Confirmed in cohort reports | Confirmed plus resolved. Both have a positive review decision. |
-| Dismissed share | 146 dismissed divided by 279 reviewed cases, or 52.3%. A zero denominator yields N/A. |
-| Age | Calendar days from intake through the simulation cutoff, including time before any reopening. |
-| Priority | A member ID pattern receives high priority. Other demo patterns receive medium priority. |
+| First decision | Earliest Confirm or Dismiss event. Assignment and escalation do not qualify. |
+| SLA target | High priority within one calendar day, medium within three. Exactly on the boundary counts as on time. These are illustrative choices. |
+| SLA attainment | On-time first decisions / (all first decisions + overdue cases without a first decision). Open cases still within target are excluded. The baseline has 252 on time, 27 late, 23 overdue and 17 still within target. |
+| Mean review time | Mean days from receipt through first decision among cases with a decision. |
+| Median closure time | Median days from receipt through the latest dismissal or resolution for currently closed cases. Reopened open cases are excluded. |
+| Escalation share | Cases ever escalated / all cases. |
+| Reopen share | Cases ever reopened / cases ever dismissed or resolved. Multiple reopenings count once per case. |
+| Open inventory | Pending, Escalated and Confirmed. Age bands are 0–2, 3–7 and 8+ days. Reopening preserves first-decision history. |
+| Closing balance | Starting open + arrivals + reopening events − dismissal and resolution events. Confirming a finding leaves it open. |
+| Daily closure share | Closure events / (starting open + arrivals + reopening events). The grain is events, including repeat closures. |
+| Coverage | Completed batches / expected batches. Missing and failed scans have unknown counts. Zero alerts require a completed scan. |
+| Dismissed share | Currently dismissed / (dismissed + confirmed + resolved). The baseline has 146/279. Reopening removes the case from this denominator until a new decision. |
 
-The dismissed share describes reviewed alerts. Estimating a classifier's false positive rate would require known negatives across the underlying population. The fixture provides no performance estimate for real data.
+Undefined ratios and empty time samples display N/A. Weeks start on Monday. The final week and both months are partial. Daily, weekly, monthly and project reports use the latest state. They answer a different question from event-day balances. For instance, an earlier decision can still count for SLA after the case is reopened.
 
-Weekly cohorts start on Monday. Both months are partial. A later review changes the original intake cohort. These summaries cannot reconstruct the backlog as it looked on each historical date. Use the ordered event log for individual histories.
+## Signal interpretation
 
-## Data handling
-
-The seeded generator scans one short artifact at a time. It retains the first matching category, a priority and a fixed context label. Generated text never enters the case table. The eight example patterns and their initial dispositions are deliberately simple. Email examples use the reserved .invalid suffix. No external API receives artifacts.
-
-A project and day uniquely identify a batch. The fixture loads in a single transaction. A populated database skips the entire seed step, preserving user decisions. There is no live incremental ingestion or automatic recovery of failed scans.
-
-The application checks state, reason, version and event date. SQLite triggers block ordinary updates and deletes on history. The interface assigns role labels for the demonstration. A database administrator could still change the database. This is a single-user example, with no authenticated approvals or tamper-proof storage.
+The first matching rule assigns one category per synthetic artifact. Member ID, labeled DOB, medical record reference, labeled name, home address and policy ID receive high priority. Email, phone, unqualified date and provider reference receive medium priority. Provider references alone do not establish patient identity. The placeholder patterns only support the included synthetic vocabulary. No recall or real-world accuracy estimate is available.

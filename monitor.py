@@ -25,6 +25,12 @@ SAMPLES = [
     ("Example 202-555-0112", "Number appears in an example"),
 ]
 RULES = [
+    (r"\bMRN:\s*SIM-\d{6}\b", "Medical record", "High"),
+    (r"\bPatient:\s*[A-Z][a-z]+ [A-Z][a-z]+\b", "Patient name", "High"),
+    (r"\bHome:\s*\d+ [A-Za-z]+ (?:Street|Road|Lane)\b", "Address", "High"),
+    (r"\bPolicy:\s*POL-\d{6}\b", "Policy ID", "High"),
+    (r"\bProvider:\s*PRV-\d{6}\b", "Provider ID", "Medium"),
+    (r"\bDOB:?\s*\d{4}-\d{2}-\d{2}\b", "Date", "High"),
     (r"\bDEMO-\d{6}\b", "Member ID", "High"),
     (r"\b[\w.]+@[\w.]+\.invalid\b", "Email", "Medium"),
     (r"\b\d{4}-\d{2}-\d{2}\b", "Date", "Medium"),
@@ -55,7 +61,14 @@ def screen(text):
     return None
 
 
-def record(db, key, action, reason, version, day=CUTOFF):
+def today(db):
+    value = db.execute("SELECT max(day) FROM batches").fetchone()[0]
+    return date.fromisoformat(value) if value else CUTOFF
+
+
+def record(db, key, action, reason, version, day=None):
+    cutoff = max(CUTOFF, today(db))
+    day = day or cutoff
     row = db.execute("SELECT * FROM queue WHERE id=?", (key,)).fetchone()
     if not row or row["version"] != version:
         raise ValueError("Case unavailable or changed. Refresh and retry.")
@@ -64,7 +77,7 @@ def record(db, key, action, reason, version, day=CUTOFF):
         raise ValueError("Choose a valid action and reason.")
     if action == "Assign" and row["owner"] != "Unassigned":
         raise ValueError("Already assigned.")
-    if not row["updated"] <= day.isoformat() <= CUTOFF.isoformat():
+    if not row["updated"] <= day.isoformat() <= cutoff.isoformat():
         raise ValueError("Invalid event date.")
     actor = "Privacy lead" if row["state"] == "Escalated" or action == "Resolve" else "Analyst"
     owner = {"Escalated": "Privacy lead", "Confirmed": "Project owner",

@@ -24,7 +24,15 @@ CREATE TRIGGER IF NOT EXISTS keep_history BEFORE UPDATE ON events
 BEGIN SELECT RAISE(ABORT,'Append a new decision instead'); END;
 CREATE TRIGGER IF NOT EXISTS prevent_delete BEFORE DELETE ON events
 BEGIN SELECT RAISE(ABORT,'History cannot be deleted'); END;
-CREATE VIEW IF NOT EXISTS queue AS
+CREATE TABLE IF NOT EXISTS receipts (
+    day TEXT, project TEXT, received TEXT NOT NULL, prior TEXT NOT NULL,
+    status TEXT NOT NULL, digest TEXT NOT NULL,
+    PRIMARY KEY(day,project,digest), FOREIGN KEY(day,project) REFERENCES batches
+);
+DROP VIEW IF EXISTS queue;
+CREATE VIEW queue AS
 SELECT a.*, e.state, e.owner, e.seq AS version, e.reason, e.day AS updated,
-       CAST(julianday((SELECT max(day) FROM batches)) - julianday(a.day) AS INTEGER) AS age
-FROM alerts a JOIN events e ON e.seq=(SELECT max(seq) FROM events WHERE id=a.id);
+       first.day AS received,
+       CAST(julianday((SELECT max(day) FROM batches)) - julianday(first.day) AS INTEGER) AS age
+FROM alerts a JOIN events e ON e.seq=(SELECT max(seq) FROM events WHERE id=a.id)
+JOIN events first ON first.id=a.id AND first.action='Open';

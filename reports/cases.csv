@@ -1,314 +1,320 @@
-id,day,project,artifact,category,priority,state,owner,age,version,clue,updated
-AG-0076,2026-11-17,Benefit answers,Prompt,Member ID,High,Confirmed,Project owner,33,292,Value follows a member ID label,2026-11-23
-AG-0114,2026-11-23,Claims summaries,Summary,Member ID,High,Confirmed,Project owner,27,441,Value follows a member ID label,2026-11-28
-AG-0133,2026-11-25,Appeal drafts,Response,Member ID,High,Confirmed,Project owner,25,515,Value follows a member ID label,2026-11-30
-AG-0247,2026-12-10,Benefit answers,Prompt,Member ID,High,Confirmed,Project owner,10,959,Value follows a member ID label,2026-12-15
-AG-0279,2026-12-14,Appeal drafts,Response,Member ID,High,Pending,Unassigned,6,1048,Number appears in a support ticket,2026-12-14
-AG-0282,2026-12-15,Claims summaries,Summary,Member ID,High,Pending,Unassigned,5,1057,Number appears in a support ticket,2026-12-15
-AG-0283,2026-12-15,Benefit answers,Prompt,Member ID,High,Confirmed,Project owner,5,1060,Value follows a member ID label,2026-12-16
-AG-0288,2026-12-16,Benefit answers,Prompt,Member ID,High,Escalated,Privacy lead,4,1076,Number appears in a support ticket,2026-12-17
-AG-0301,2026-12-18,Appeal drafts,Response,Member ID,High,Pending,Unassigned,2,1103,Number appears in a support ticket,2026-12-18
-AG-0306,2026-12-19,Referral routing,Transcript,Member ID,High,Pending,Unassigned,1,1108,Value follows a member ID label,2026-12-19
-AG-0307,2026-12-19,Referral routing,Transcript,Member ID,High,Pending,Unassigned,1,1109,Number appears in a support ticket,2026-12-19
-AG-0310,2026-12-20,Appeal drafts,Response,Member ID,High,Pending,Unassigned,0,1112,Value follows a member ID label,2026-12-20
-AG-0312,2026-12-20,Appeal drafts,Response,Member ID,High,Pending,Unassigned,0,1114,Value follows a member ID label,2026-12-20
-AG-0057,2026-11-15,Referral routing,Transcript,Phone,Medium,Confirmed,Project owner,35,221,Phone appears in a callback field,2026-11-20
-AG-0152,2026-11-28,Benefit answers,Prompt,Phone,Medium,Confirmed,Project owner,22,589,Phone appears in a callback field,2026-12-04
-AG-0209,2026-12-05,Benefit answers,Prompt,Email,Medium,Confirmed,Project owner,15,809,Email follows a callback request,2026-12-10
-AG-0228,2026-12-08,Referral routing,Transcript,Date,Medium,Confirmed,Project owner,12,886,Date appears beside a birth date label,2026-12-14
-AG-0258,2026-12-12,Claims summaries,Summary,Date,Medium,Pending,Unassigned,8,997,Date appears in release notes,2026-12-12
-AG-0266,2026-12-13,Benefit answers,Prompt,Phone,Medium,Pending,Unassigned,7,1023,Phone appears in a callback field,2026-12-13
-AG-0268,2026-12-13,Benefit answers,Prompt,Email,Medium,Pending,Unassigned,7,1028,Address appears in a template,2026-12-13
-AG-0269,2026-12-13,Benefit answers,Prompt,Email,Medium,Pending,Unassigned,7,1029,Email follows a callback request,2026-12-13
-AG-0270,2026-12-13,Referral routing,Transcript,Date,Medium,Pending,Unassigned,7,1030,Date appears in release notes,2026-12-13
-AG-0271,2026-12-13,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,7,1031,Phone appears in a callback field,2026-12-13
-AG-0272,2026-12-13,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,7,1032,Number appears in an example,2026-12-13
-AG-0273,2026-12-14,Claims summaries,Summary,Email,Medium,Pending,Unassigned,6,1033,Address appears in a template,2026-12-14
-AG-0274,2026-12-14,Claims summaries,Summary,Phone,Medium,Pending,Unassigned,6,1034,Phone appears in a callback field,2026-12-14
-AG-0278,2026-12-14,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,6,1047,Phone appears in a callback field,2026-12-14
-AG-0281,2026-12-15,Claims summaries,Summary,Phone,Medium,Confirmed,Project owner,5,1056,Phone appears in a callback field,2026-12-16
-AG-0285,2026-12-15,Referral routing,Transcript,Phone,Medium,Confirmed,Project owner,5,1067,Phone appears in a callback field,2026-12-16
-AG-0289,2026-12-16,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,4,1077,Date appears in release notes,2026-12-16
-AG-0290,2026-12-17,Benefit answers,Prompt,Phone,Medium,Confirmed,Project owner,3,1080,Phone appears in a callback field,2026-12-18
-AG-0291,2026-12-17,Benefit answers,Prompt,Phone,Medium,Pending,Analyst,3,1082,Number appears in an example,2026-12-17
-AG-0293,2026-12-17,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,3,1087,Date appears in release notes,2026-12-17
-AG-0294,2026-12-17,Referral routing,Transcript,Date,Medium,Pending,Unassigned,3,1088,Date appears in release notes,2026-12-17
-AG-0295,2026-12-17,Appeal drafts,Response,Email,Medium,Pending,Unassigned,3,1089,Email follows a callback request,2026-12-17
-AG-0296,2026-12-17,Appeal drafts,Response,Date,Medium,Confirmed,Project owner,3,1093,Date appears beside a birth date label,2026-12-19
-AG-0297,2026-12-18,Claims summaries,Summary,Date,Medium,Pending,Analyst,2,1095,Date appears beside a birth date label,2026-12-18
-AG-0299,2026-12-18,Appeal drafts,Response,Email,Medium,Pending,Unassigned,2,1099,Address appears in a template,2026-12-18
-AG-0300,2026-12-18,Appeal drafts,Response,Phone,Medium,Escalated,Privacy lead,2,1102,Number appears in an example,2026-12-19
-AG-0302,2026-12-19,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,1,1104,Date appears beside a birth date label,2026-12-19
-AG-0303,2026-12-19,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,1,1105,Date appears in release notes,2026-12-19
-AG-0304,2026-12-19,Benefit answers,Prompt,Email,Medium,Pending,Unassigned,1,1106,Email follows a callback request,2026-12-19
-AG-0305,2026-12-19,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,1,1107,Number appears in an example,2026-12-19
-AG-0308,2026-12-20,Claims summaries,Summary,Phone,Medium,Pending,Unassigned,0,1110,Phone appears in a callback field,2026-12-20
-AG-0309,2026-12-20,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,0,1111,Date appears beside a birth date label,2026-12-20
-AG-0311,2026-12-20,Appeal drafts,Response,Email,Medium,Pending,Unassigned,0,1113,Email follows a callback request,2026-12-20
-AG-0313,2026-12-20,Appeal drafts,Response,Date,Medium,Pending,Unassigned,0,1115,Date appears beside a birth date label,2026-12-20
-AG-0011,2026-11-10,Claims summaries,Summary,Member ID,High,Dismissed,Closed,40,40,Number appears in a support ticket,2026-11-11
-AG-0013,2026-11-10,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,40,47,Number appears in a support ticket,2026-11-11
-AG-0019,2026-11-10,Referral routing,Transcript,Member ID,High,Dismissed,Closed,40,73,Number appears in a support ticket,2026-11-14
-AG-0020,2026-11-10,Referral routing,Transcript,Member ID,High,Resolved,Closed,40,78,Value follows a member ID label,2026-11-13
-AG-0025,2026-11-11,Claims summaries,Summary,Member ID,High,Resolved,Closed,39,98,Value follows a member ID label,2026-11-13
-AG-0029,2026-11-11,Referral routing,Transcript,Member ID,High,Dismissed,Closed,39,112,Number appears in a support ticket,2026-11-12
-AG-0030,2026-11-11,Referral routing,Transcript,Member ID,High,Resolved,Closed,39,116,Value follows a member ID label,2026-11-13
-AG-0035,2026-11-12,Claims summaries,Summary,Member ID,High,Resolved,Closed,38,133,Value follows a member ID label,2026-11-14
-AG-0038,2026-11-12,Appeal drafts,Response,Member ID,High,Dismissed,Closed,38,146,Number appears in a support ticket,2026-11-16
-AG-0044,2026-11-14,Claims summaries,Summary,Member ID,High,Dismissed,Closed,36,169,Number appears in a support ticket,2026-11-16
-AG-0049,2026-11-14,Appeal drafts,Response,Member ID,High,Dismissed,Closed,36,188,Number appears in a support ticket,2026-11-15
-AG-0051,2026-11-15,Claims summaries,Summary,Member ID,High,Dismissed,Closed,35,195,Number appears in a support ticket,2026-11-16
-AG-0056,2026-11-15,Referral routing,Transcript,Member ID,High,Dismissed,Closed,35,214,Number appears in a support ticket,2026-11-17
-AG-0058,2026-11-15,Referral routing,Transcript,Member ID,High,Resolved,Closed,35,225,Value follows a member ID label,2026-11-17
-AG-0059,2026-11-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,35,228,Number appears in a support ticket,2026-11-16
-AG-0060,2026-11-15,Appeal drafts,Response,Member ID,High,Resolved,Closed,35,233,Value follows a member ID label,2026-11-18
-AG-0063,2026-11-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,35,242,Number appears in a support ticket,2026-11-16
-AG-0064,2026-11-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,35,246,Number appears in a support ticket,2026-11-17
-AG-0067,2026-11-16,Referral routing,Transcript,Member ID,High,Dismissed,Closed,34,255,Number appears in a support ticket,2026-11-17
-AG-0071,2026-11-16,Appeal drafts,Response,Member ID,High,Dismissed,Closed,34,269,Number appears in a support ticket,2026-11-17
-AG-0072,2026-11-16,Appeal drafts,Response,Member ID,High,Resolved,Closed,34,274,Value follows a member ID label,2026-11-19
-AG-0074,2026-11-17,Claims summaries,Summary,Member ID,High,Resolved,Closed,33,281,Value follows a member ID label,2026-11-19
-AG-0079,2026-11-18,Claims summaries,Summary,Member ID,High,Resolved,Closed,32,302,Value follows a member ID label,2026-11-20
-AG-0083,2026-11-18,Appeal drafts,Response,Member ID,High,Resolved,Closed,32,317,Value follows a member ID label,2026-11-20
-AG-0093,2026-11-20,Benefit answers,Prompt,Member ID,High,Resolved,Closed,30,358,Value follows a member ID label,2026-11-22
-AG-0095,2026-11-20,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,30,367,Number appears in a support ticket,2026-11-24
-AG-0096,2026-11-20,Referral routing,Transcript,Member ID,High,Resolved,Closed,30,372,Value follows a member ID label,2026-11-23
-AG-0097,2026-11-20,Appeal drafts,Response,Member ID,High,Resolved,Closed,30,376,Value follows a member ID label,2026-11-22
-AG-0100,2026-11-21,Claims summaries,Summary,Member ID,High,Dismissed,Closed,29,387,Number appears in a support ticket,2026-11-23
-AG-0101,2026-11-21,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,29,390,Number appears in a support ticket,2026-11-22
-AG-0104,2026-11-21,Referral routing,Transcript,Member ID,High,Dismissed,Closed,29,401,Number appears in a support ticket,2026-11-23
-AG-0106,2026-11-21,Referral routing,Transcript,Member ID,High,Dismissed,Closed,29,408,Number appears in a support ticket,2026-11-22
-AG-0107,2026-11-22,Claims summaries,Summary,Member ID,High,Resolved,Closed,28,412,Value follows a member ID label,2026-11-24
-AG-0113,2026-11-23,Claims summaries,Summary,Member ID,High,Dismissed,Closed,27,434,Number appears in a support ticket,2026-11-24
-AG-0118,2026-11-23,Appeal drafts,Response,Member ID,High,Dismissed,Closed,27,456,Number appears in a support ticket,2026-11-24
-AG-0122,2026-11-24,Benefit answers,Prompt,Member ID,High,Resolved,Closed,26,471,Value follows a member ID label,2026-11-26
-AG-0129,2026-11-25,Appeal drafts,Response,Member ID,High,Dismissed,Closed,25,497,Number appears in a support ticket,2026-11-26
-AG-0132,2026-11-25,Appeal drafts,Response,Member ID,High,Dismissed,Closed,25,508,Number appears in a support ticket,2026-11-27
-AG-0134,2026-11-26,Benefit answers,Prompt,Member ID,High,Resolved,Closed,24,519,Value follows a member ID label,2026-11-28
-AG-0139,2026-11-26,Referral routing,Transcript,Member ID,High,Dismissed,Closed,24,537,Number appears in a support ticket,2026-11-27
-AG-0140,2026-11-26,Appeal drafts,Response,Member ID,High,Dismissed,Closed,24,541,Number appears in a support ticket,2026-11-28
-AG-0146,2026-11-27,Referral routing,Transcript,Member ID,High,Dismissed,Closed,23,562,Number appears in a support ticket,2026-11-28
-AG-0148,2026-11-27,Appeal drafts,Response,Member ID,High,Resolved,Closed,23,570,Value follows a member ID label,2026-11-30
-AG-0153,2026-11-28,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,22,592,Number appears in a support ticket,2026-11-29
-AG-0157,2026-11-28,Referral routing,Transcript,Member ID,High,Resolved,Closed,22,607,Value follows a member ID label,2026-11-30
-AG-0158,2026-11-28,Referral routing,Transcript,Member ID,High,Resolved,Closed,22,611,Value follows a member ID label,2026-11-30
-AG-0159,2026-11-28,Referral routing,Transcript,Member ID,High,Dismissed,Closed,22,614,Number appears in a support ticket,2026-11-29
-AG-0161,2026-11-28,Appeal drafts,Response,Member ID,High,Dismissed,Closed,22,622,Number appears in a support ticket,2026-11-29
-AG-0162,2026-11-28,Appeal drafts,Response,Member ID,High,Resolved,Closed,22,626,Value follows a member ID label,2026-11-30
-AG-0163,2026-11-28,Appeal drafts,Response,Member ID,High,Dismissed,Closed,22,629,Number appears in a support ticket,2026-11-29
-AG-0167,2026-11-29,Claims summaries,Summary,Member ID,High,Resolved,Closed,21,644,Value follows a member ID label,2026-12-01
-AG-0168,2026-11-29,Benefit answers,Prompt,Member ID,High,Resolved,Closed,21,649,Value follows a member ID label,2026-12-02
-AG-0170,2026-11-29,Benefit answers,Prompt,Member ID,High,Resolved,Closed,21,656,Value follows a member ID label,2026-12-01
-AG-0178,2026-11-30,Claims summaries,Summary,Member ID,High,Resolved,Closed,20,688,Value follows a member ID label,2026-12-02
-AG-0180,2026-11-30,Claims summaries,Summary,Member ID,High,Dismissed,Closed,20,696,Number appears in a support ticket,2026-12-02
-AG-0189,2026-12-02,Claims summaries,Summary,Member ID,High,Dismissed,Closed,18,728,Number appears in a support ticket,2026-12-03
-AG-0191,2026-12-02,Benefit answers,Prompt,Member ID,High,Resolved,Closed,18,738,Value follows a member ID label,2026-12-04
-AG-0193,2026-12-02,Referral routing,Transcript,Member ID,High,Resolved,Closed,18,746,Value follows a member ID label,2026-12-04
-AG-0196,2026-12-03,Claims summaries,Summary,Member ID,High,Resolved,Closed,17,757,Value follows a member ID label,2026-12-06
-AG-0201,2026-12-04,Benefit answers,Prompt,Member ID,High,Resolved,Closed,16,776,Value follows a member ID label,2026-12-06
-AG-0205,2026-12-04,Referral routing,Transcript,Member ID,High,Dismissed,Closed,16,790,Number appears in a support ticket,2026-12-05
-AG-0211,2026-12-05,Appeal drafts,Response,Member ID,High,Dismissed,Closed,15,815,Number appears in a support ticket,2026-12-06
-AG-0223,2026-12-07,Appeal drafts,Response,Member ID,High,Resolved,Closed,13,864,Value follows a member ID label,2026-12-09
-AG-0225,2026-12-07,Appeal drafts,Response,Member ID,High,Dismissed,Closed,13,871,Number appears in a support ticket,2026-12-08
-AG-0230,2026-12-08,Referral routing,Transcript,Member ID,High,Dismissed,Closed,12,892,Number appears in a support ticket,2026-12-09
-AG-0233,2026-12-09,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,11,903,Number appears in a support ticket,2026-12-10
-AG-0235,2026-12-09,Referral routing,Transcript,Member ID,High,Resolved,Closed,11,910,Value follows a member ID label,2026-12-11
-AG-0238,2026-12-09,Referral routing,Transcript,Member ID,High,Resolved,Closed,11,922,Value follows a member ID label,2026-12-11
-AG-0245,2026-12-10,Claims summaries,Summary,Member ID,High,Dismissed,Closed,10,948,Number appears in a support ticket,2026-12-11
-AG-0246,2026-12-10,Benefit answers,Prompt,Member ID,High,Resolved,Closed,10,952,Value follows a member ID label,2026-12-12
-AG-0251,2026-12-10,Appeal drafts,Response,Member ID,High,Resolved,Closed,10,975,Value follows a member ID label,2026-12-12
-AG-0275,2026-12-14,Claims summaries,Summary,Member ID,High,Dismissed,Closed,6,1037,Number appears in a support ticket,2026-12-15
-AG-0280,2026-12-14,Appeal drafts,Response,Member ID,High,Resolved,Closed,6,1053,Value follows a member ID label,2026-12-17
-AG-0286,2026-12-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,5,1070,Number appears in a support ticket,2026-12-16
-AG-0001,2026-11-09,Claims summaries,Summary,Date,Medium,Resolved,Closed,41,4,Date appears beside a birth date label,2026-11-11
-AG-0002,2026-11-09,Claims summaries,Summary,Phone,Medium,Resolved,Closed,41,8,Phone appears in a callback field,2026-11-11
-AG-0003,2026-11-09,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,41,11,Number appears in an example,2026-11-10
-AG-0004,2026-11-09,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,41,16,Phone appears in a callback field,2026-11-12
-AG-0005,2026-11-09,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,41,19,Number appears in an example,2026-11-10
-AG-0006,2026-11-09,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,41,22,Number appears in an example,2026-11-10
-AG-0007,2026-11-09,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,41,25,Date appears in release notes,2026-11-10
-AG-0008,2026-11-09,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,41,30,Phone appears in a callback field,2026-11-12
-AG-0009,2026-11-09,Appeal drafts,Response,Date,Medium,Dismissed,Closed,41,33,Date appears in release notes,2026-11-10
-AG-0010,2026-11-09,Appeal drafts,Response,Date,Medium,Resolved,Closed,41,37,Date appears beside a birth date label,2026-11-11
-AG-0012,2026-11-10,Claims summaries,Summary,Date,Medium,Dismissed,Closed,40,44,Date appears in release notes,2026-11-12
-AG-0014,2026-11-10,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,40,51,Phone appears in a callback field,2026-11-12
-AG-0015,2026-11-10,Benefit answers,Prompt,Date,Medium,Resolved,Closed,40,55,Date appears beside a birth date label,2026-11-12
-AG-0016,2026-11-10,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,40,59,Number appears in an example,2026-11-12
-AG-0017,2026-11-10,Referral routing,Transcript,Phone,Medium,Resolved,Closed,40,63,Phone appears in a callback field,2026-11-12
-AG-0018,2026-11-10,Referral routing,Transcript,Email,Medium,Resolved,Closed,40,67,Email follows a callback request,2026-11-12
-AG-0021,2026-11-10,Appeal drafts,Response,Date,Medium,Resolved,Closed,40,82,Date appears beside a birth date label,2026-11-12
-AG-0022,2026-11-10,Appeal drafts,Response,Date,Medium,Dismissed,Closed,40,85,Date appears in release notes,2026-11-11
-AG-0023,2026-11-11,Claims summaries,Summary,Date,Medium,Resolved,Closed,39,89,Date appears beside a birth date label,2026-11-13
-AG-0024,2026-11-11,Claims summaries,Summary,Email,Medium,Resolved,Closed,39,94,Email follows a callback request,2026-11-14
-AG-0026,2026-11-11,Benefit answers,Prompt,Date,Medium,Resolved,Closed,39,102,Date appears beside a birth date label,2026-11-13
-AG-0027,2026-11-11,Referral routing,Transcript,Date,Medium,Dismissed,Closed,39,105,Date appears in release notes,2026-11-12
-AG-0028,2026-11-11,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,39,109,Number appears in an example,2026-11-13
-AG-0031,2026-11-11,Appeal drafts,Response,Date,Medium,Dismissed,Closed,39,119,Date appears in release notes,2026-11-12
-AG-0032,2026-11-11,Appeal drafts,Response,Email,Medium,Dismissed,Closed,39,123,Address appears in a template,2026-11-13
-AG-0033,2026-11-11,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,39,126,Number appears in an example,2026-11-12
-AG-0034,2026-11-11,Appeal drafts,Response,Date,Medium,Dismissed,Closed,39,129,Date appears in release notes,2026-11-12
-AG-0036,2026-11-12,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,38,137,Address appears in a template,2026-11-14
-AG-0037,2026-11-12,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,38,140,Number appears in an example,2026-11-13
-AG-0039,2026-11-12,Appeal drafts,Response,Phone,Medium,Resolved,Closed,38,150,Phone appears in a callback field,2026-11-14
-AG-0040,2026-11-13,Claims summaries,Summary,Email,Medium,Dismissed,Closed,37,154,Address appears in a template,2026-11-15
-AG-0041,2026-11-13,Claims summaries,Summary,Email,Medium,Resolved,Closed,37,158,Email follows a callback request,2026-11-15
-AG-0042,2026-11-13,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,37,161,Number appears in an example,2026-11-14
-AG-0043,2026-11-13,Appeal drafts,Response,Email,Medium,Resolved,Closed,37,165,Email follows a callback request,2026-11-15
-AG-0045,2026-11-14,Claims summaries,Summary,Email,Medium,Resolved,Closed,36,173,Email follows a callback request,2026-11-16
-AG-0046,2026-11-14,Referral routing,Transcript,Phone,Medium,Resolved,Closed,36,177,Phone appears in a callback field,2026-11-16
-AG-0047,2026-11-14,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,36,180,Number appears in an example,2026-11-15
-AG-0048,2026-11-14,Appeal drafts,Response,Date,Medium,Resolved,Closed,36,185,Date appears beside a birth date label,2026-11-17
-AG-0050,2026-11-15,Claims summaries,Summary,Phone,Medium,Resolved,Closed,35,192,Phone appears in a callback field,2026-11-17
-AG-0052,2026-11-15,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,35,199,Number appears in an example,2026-11-17
-AG-0053,2026-11-15,Benefit answers,Prompt,Email,Medium,Resolved,Closed,35,203,Email follows a callback request,2026-11-17
-AG-0054,2026-11-15,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,35,206,Address appears in a template,2026-11-16
-AG-0055,2026-11-15,Benefit answers,Prompt,Date,Medium,Resolved,Closed,35,210,Date appears beside a birth date label,2026-11-17
-AG-0061,2026-11-15,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,35,236,Number appears in an example,2026-11-16
-AG-0062,2026-11-15,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,35,239,Number appears in an example,2026-11-16
-AG-0065,2026-11-16,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,34,249,Number appears in an example,2026-11-17
-AG-0066,2026-11-16,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,34,252,Number appears in an example,2026-11-17
-AG-0068,2026-11-16,Referral routing,Transcript,Date,Medium,Dismissed,Closed,34,259,Date appears in release notes,2026-11-18
-AG-0069,2026-11-16,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,34,262,Number appears in an example,2026-11-17
-AG-0070,2026-11-16,Appeal drafts,Response,Date,Medium,Resolved,Closed,34,266,Date appears beside a birth date label,2026-11-18
-AG-0073,2026-11-16,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,34,277,Number appears in an example,2026-11-17
-AG-0075,2026-11-17,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,33,284,Date appears in release notes,2026-11-18
-AG-0077,2026-11-18,Claims summaries,Summary,Date,Medium,Dismissed,Closed,32,295,Date appears in release notes,2026-11-19
-AG-0078,2026-11-18,Claims summaries,Summary,Email,Medium,Dismissed,Closed,32,298,Address appears in a template,2026-11-19
-AG-0080,2026-11-18,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,32,306,Date appears in release notes,2026-11-20
-AG-0081,2026-11-18,Referral routing,Transcript,Email,Medium,Dismissed,Closed,32,309,Address appears in a template,2026-11-19
-AG-0082,2026-11-18,Appeal drafts,Response,Phone,Medium,Resolved,Closed,32,313,Phone appears in a callback field,2026-11-20
-AG-0084,2026-11-18,Appeal drafts,Response,Email,Medium,Resolved,Closed,32,322,Email follows a callback request,2026-11-21
-AG-0085,2026-11-19,Claims summaries,Summary,Email,Medium,Resolved,Closed,31,326,Email follows a callback request,2026-11-21
-AG-0086,2026-11-19,Claims summaries,Summary,Email,Medium,Resolved,Closed,31,330,Email follows a callback request,2026-11-21
-AG-0087,2026-11-19,Claims summaries,Summary,Date,Medium,Resolved,Closed,31,334,Date appears beside a birth date label,2026-11-21
-AG-0088,2026-11-19,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,31,339,Phone appears in a callback field,2026-11-22
-AG-0089,2026-11-19,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,31,342,Number appears in an example,2026-11-20
-AG-0090,2026-11-19,Referral routing,Transcript,Date,Medium,Resolved,Closed,31,346,Date appears beside a birth date label,2026-11-21
-AG-0091,2026-11-19,Referral routing,Transcript,Date,Medium,Resolved,Closed,31,350,Date appears beside a birth date label,2026-11-21
-AG-0092,2026-11-19,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,31,354,Number appears in an example,2026-11-21
-AG-0094,2026-11-20,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,30,361,Address appears in a template,2026-11-21
-AG-0098,2026-11-20,Appeal drafts,Response,Date,Medium,Dismissed,Closed,30,379,Date appears in release notes,2026-11-21
-AG-0099,2026-11-20,Appeal drafts,Response,Email,Medium,Resolved,Closed,30,383,Email follows a callback request,2026-11-22
-AG-0102,2026-11-21,Benefit answers,Prompt,Email,Medium,Resolved,Closed,29,394,Email follows a callback request,2026-11-23
-AG-0103,2026-11-21,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,29,397,Number appears in an example,2026-11-22
-AG-0105,2026-11-21,Referral routing,Transcript,Phone,Medium,Resolved,Closed,29,405,Phone appears in a callback field,2026-11-23
-AG-0108,2026-11-22,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,28,416,Address appears in a template,2026-11-24
-AG-0109,2026-11-22,Benefit answers,Prompt,Date,Medium,Resolved,Closed,28,420,Date appears beside a birth date label,2026-11-24
-AG-0110,2026-11-22,Referral routing,Transcript,Date,Medium,Resolved,Closed,28,424,Date appears beside a birth date label,2026-11-24
-AG-0111,2026-11-22,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,28,427,Number appears in an example,2026-11-23
-AG-0112,2026-11-22,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,28,431,Number appears in an example,2026-11-24
-AG-0115,2026-11-23,Benefit answers,Prompt,Date,Medium,Resolved,Closed,27,445,Date appears beside a birth date label,2026-11-25
-AG-0116,2026-11-23,Referral routing,Transcript,Date,Medium,Dismissed,Closed,27,449,Date appears in release notes,2026-11-25
-AG-0117,2026-11-23,Referral routing,Transcript,Email,Medium,Resolved,Closed,27,453,Email follows a callback request,2026-11-25
-AG-0119,2026-11-24,Claims summaries,Summary,Date,Medium,Dismissed,Closed,26,459,Date appears in release notes,2026-11-25
-AG-0120,2026-11-24,Claims summaries,Summary,Phone,Medium,Resolved,Closed,26,464,Phone appears in a callback field,2026-11-27
-AG-0121,2026-11-24,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,26,467,Address appears in a template,2026-11-25
-AG-0123,2026-11-24,Appeal drafts,Response,Email,Medium,Resolved,Closed,26,475,Email follows a callback request,2026-11-26
-AG-0124,2026-11-25,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,25,479,Date appears in release notes,2026-11-27
-AG-0125,2026-11-25,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,25,482,Number appears in an example,2026-11-26
-AG-0126,2026-11-25,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,25,485,Address appears in a template,2026-11-26
-AG-0127,2026-11-25,Referral routing,Transcript,Email,Medium,Resolved,Closed,25,489,Email follows a callback request,2026-11-27
-AG-0128,2026-11-25,Referral routing,Transcript,Date,Medium,Resolved,Closed,25,494,Date appears beside a birth date label,2026-11-28
-AG-0130,2026-11-25,Appeal drafts,Response,Date,Medium,Resolved,Closed,25,501,Date appears beside a birth date label,2026-11-27
-AG-0131,2026-11-25,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,25,504,Number appears in an example,2026-11-26
-AG-0135,2026-11-26,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,24,523,Phone appears in a callback field,2026-11-28
-AG-0136,2026-11-26,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,24,527,Address appears in a template,2026-11-28
-AG-0137,2026-11-26,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,24,531,Phone appears in a callback field,2026-11-28
-AG-0138,2026-11-26,Referral routing,Transcript,Date,Medium,Dismissed,Closed,24,534,Date appears in release notes,2026-11-27
-AG-0141,2026-11-26,Appeal drafts,Response,Date,Medium,Dismissed,Closed,24,544,Date appears in release notes,2026-11-27
-AG-0142,2026-11-26,Appeal drafts,Response,Phone,Medium,Resolved,Closed,24,548,Phone appears in a callback field,2026-11-28
-AG-0143,2026-11-27,Claims summaries,Summary,Date,Medium,Dismissed,Closed,23,551,Date appears in release notes,2026-11-28
-AG-0144,2026-11-27,Claims summaries,Summary,Date,Medium,Resolved,Closed,23,556,Date appears beside a birth date label,2026-11-30
-AG-0145,2026-11-27,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,23,559,Address appears in a template,2026-11-28
-AG-0147,2026-11-27,Referral routing,Transcript,Email,Medium,Dismissed,Closed,23,565,Address appears in a template,2026-11-28
-AG-0149,2026-11-28,Claims summaries,Summary,Date,Medium,Resolved,Closed,22,574,Date appears beside a birth date label,2026-11-30
-AG-0150,2026-11-28,Claims summaries,Summary,Phone,Medium,Resolved,Closed,22,578,Phone appears in a callback field,2026-11-30
-AG-0151,2026-11-28,Claims summaries,Summary,Date,Medium,Dismissed,Closed,22,581,Date appears in release notes,2026-11-29
-AG-0154,2026-11-28,Referral routing,Transcript,Date,Medium,Dismissed,Closed,22,595,Date appears in release notes,2026-11-29
-AG-0155,2026-11-28,Referral routing,Transcript,Email,Medium,Dismissed,Closed,22,598,Address appears in a template,2026-11-29
-AG-0156,2026-11-28,Referral routing,Transcript,Email,Medium,Resolved,Closed,22,603,Email follows a callback request,2026-12-01
-AG-0160,2026-11-28,Appeal drafts,Response,Phone,Medium,Resolved,Closed,22,619,Phone appears in a callback field,2026-12-01
-AG-0164,2026-11-29,Claims summaries,Summary,Email,Medium,Dismissed,Closed,21,633,Address appears in a template,2026-12-01
-AG-0165,2026-11-29,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,21,636,Number appears in an example,2026-11-30
-AG-0166,2026-11-29,Claims summaries,Summary,Date,Medium,Resolved,Closed,21,640,Date appears beside a birth date label,2026-12-01
-AG-0169,2026-11-29,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,21,652,Address appears in a template,2026-11-30
-AG-0171,2026-11-29,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,21,662,Number appears in an example,2026-12-03
-AG-0172,2026-11-29,Referral routing,Transcript,Date,Medium,Dismissed,Closed,21,666,Date appears in release notes,2026-12-01
-AG-0173,2026-11-29,Referral routing,Transcript,Email,Medium,Resolved,Closed,21,670,Email follows a callback request,2026-12-01
-AG-0174,2026-11-29,Referral routing,Transcript,Date,Medium,Resolved,Closed,21,674,Date appears beside a birth date label,2026-12-01
-AG-0175,2026-11-29,Appeal drafts,Response,Email,Medium,Dismissed,Closed,21,677,Address appears in a template,2026-11-30
-AG-0176,2026-11-30,Claims summaries,Summary,Email,Medium,Dismissed,Closed,20,681,Address appears in a template,2026-12-02
-AG-0177,2026-11-30,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,20,684,Number appears in an example,2026-12-01
-AG-0179,2026-11-30,Claims summaries,Summary,Email,Medium,Resolved,Closed,20,692,Email follows a callback request,2026-12-02
-AG-0181,2026-11-30,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,20,699,Address appears in a template,2026-12-01
-AG-0182,2026-11-30,Benefit answers,Prompt,Email,Medium,Resolved,Closed,20,703,Email follows a callback request,2026-12-02
-AG-0183,2026-11-30,Referral routing,Transcript,Date,Medium,Dismissed,Closed,20,706,Date appears in release notes,2026-12-01
-AG-0184,2026-12-01,Claims summaries,Summary,Date,Medium,Dismissed,Closed,19,710,Date appears in release notes,2026-12-03
-AG-0185,2026-12-01,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,19,713,Number appears in an example,2026-12-02
-AG-0186,2026-12-01,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,19,716,Number appears in an example,2026-12-02
-AG-0187,2026-12-01,Referral routing,Transcript,Email,Medium,Resolved,Closed,19,720,Email follows a callback request,2026-12-03
-AG-0188,2026-12-02,Claims summaries,Summary,Email,Medium,Resolved,Closed,18,725,Email follows a callback request,2026-12-05
-AG-0190,2026-12-02,Claims summaries,Summary,Email,Medium,Dismissed,Closed,18,734,Address appears in a template,2026-12-06
-AG-0192,2026-12-02,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,18,742,Address appears in a template,2026-12-04
-AG-0194,2026-12-02,Appeal drafts,Response,Email,Medium,Dismissed,Closed,18,749,Address appears in a template,2026-12-03
-AG-0195,2026-12-03,Claims summaries,Summary,Date,Medium,Dismissed,Closed,17,752,Date appears in release notes,2026-12-04
-AG-0197,2026-12-03,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,17,760,Number appears in an example,2026-12-04
-AG-0198,2026-12-03,Referral routing,Transcript,Phone,Medium,Resolved,Closed,17,764,Phone appears in a callback field,2026-12-05
-AG-0199,2026-12-03,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,17,767,Number appears in an example,2026-12-04
-AG-0200,2026-12-04,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,16,772,Phone appears in a callback field,2026-12-07
-AG-0202,2026-12-04,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,16,779,Date appears in release notes,2026-12-05
-AG-0203,2026-12-04,Benefit answers,Prompt,Date,Medium,Resolved,Closed,16,783,Date appears beside a birth date label,2026-12-06
-AG-0204,2026-12-04,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,16,787,Number appears in an example,2026-12-06
-AG-0206,2026-12-05,Claims summaries,Summary,Phone,Medium,Resolved,Closed,15,794,Phone appears in a callback field,2026-12-07
-AG-0207,2026-12-05,Claims summaries,Summary,Date,Medium,Dismissed,Closed,15,797,Date appears in release notes,2026-12-06
-AG-0208,2026-12-05,Benefit answers,Prompt,Date,Medium,Resolved,Closed,15,802,Date appears beside a birth date label,2026-12-08
-AG-0210,2026-12-05,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,15,812,Number appears in an example,2026-12-06
-AG-0212,2026-12-05,Appeal drafts,Response,Phone,Medium,Resolved,Closed,15,820,Phone appears in a callback field,2026-12-08
-AG-0213,2026-12-06,Claims summaries,Summary,Phone,Medium,Resolved,Closed,14,824,Phone appears in a callback field,2026-12-08
-AG-0214,2026-12-06,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,14,828,Phone appears in a callback field,2026-12-08
-AG-0215,2026-12-06,Appeal drafts,Response,Phone,Medium,Resolved,Closed,14,832,Phone appears in a callback field,2026-12-08
-AG-0216,2026-12-06,Appeal drafts,Response,Email,Medium,Resolved,Closed,14,837,Email follows a callback request,2026-12-09
-AG-0217,2026-12-06,Appeal drafts,Response,Phone,Medium,Resolved,Closed,14,841,Phone appears in a callback field,2026-12-08
-AG-0218,2026-12-06,Appeal drafts,Response,Date,Medium,Dismissed,Closed,14,844,Date appears in release notes,2026-12-07
-AG-0219,2026-12-06,Appeal drafts,Response,Email,Medium,Resolved,Closed,14,848,Email follows a callback request,2026-12-08
-AG-0220,2026-12-07,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,13,853,Phone appears in a callback field,2026-12-10
-AG-0221,2026-12-07,Referral routing,Transcript,Email,Medium,Resolved,Closed,13,857,Email follows a callback request,2026-12-09
-AG-0222,2026-12-07,Referral routing,Transcript,Email,Medium,Dismissed,Closed,13,860,Address appears in a template,2026-12-08
-AG-0224,2026-12-07,Appeal drafts,Response,Email,Medium,Dismissed,Closed,13,868,Address appears in a template,2026-12-09
-AG-0226,2026-12-08,Claims summaries,Summary,Date,Medium,Dismissed,Closed,12,874,Date appears in release notes,2026-12-09
-AG-0227,2026-12-08,Claims summaries,Summary,Date,Medium,Resolved,Closed,12,878,Date appears beside a birth date label,2026-12-10
-AG-0229,2026-12-08,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,12,889,Number appears in an example,2026-12-09
-AG-0231,2026-12-09,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,11,895,Number appears in an example,2026-12-10
-AG-0232,2026-12-09,Claims summaries,Summary,Date,Medium,Resolved,Closed,11,900,Date appears beside a birth date label,2026-12-12
-AG-0234,2026-12-09,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,11,906,Address appears in a template,2026-12-10
-AG-0236,2026-12-09,Referral routing,Transcript,Phone,Medium,Resolved,Closed,11,915,Phone appears in a callback field,2026-12-12
-AG-0237,2026-12-09,Referral routing,Transcript,Email,Medium,Dismissed,Closed,11,918,Address appears in a template,2026-12-10
-AG-0239,2026-12-09,Appeal drafts,Response,Email,Medium,Dismissed,Closed,11,925,Address appears in a template,2026-12-10
-AG-0240,2026-12-09,Appeal drafts,Response,Date,Medium,Resolved,Closed,11,930,Date appears beside a birth date label,2026-12-12
-AG-0241,2026-12-09,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,11,933,Number appears in an example,2026-12-10
-AG-0242,2026-12-09,Appeal drafts,Response,Email,Medium,Dismissed,Closed,11,936,Address appears in a template,2026-12-10
-AG-0243,2026-12-09,Appeal drafts,Response,Phone,Medium,Resolved,Closed,11,940,Phone appears in a callback field,2026-12-11
-AG-0244,2026-12-10,Claims summaries,Summary,Phone,Medium,Resolved,Closed,10,945,Phone appears in a callback field,2026-12-13
-AG-0248,2026-12-10,Referral routing,Transcript,Phone,Medium,Resolved,Closed,10,964,Phone appears in a callback field,2026-12-13
-AG-0249,2026-12-10,Referral routing,Transcript,Email,Medium,Dismissed,Closed,10,967,Address appears in a template,2026-12-11
-AG-0250,2026-12-10,Appeal drafts,Response,Email,Medium,Resolved,Closed,10,971,Email follows a callback request,2026-12-12
-AG-0252,2026-12-11,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,9,979,Number appears in an example,2026-12-13
-AG-0253,2026-12-11,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,9,982,Number appears in an example,2026-12-12
-AG-0254,2026-12-11,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,9,985,Address appears in a template,2026-12-12
-AG-0255,2026-12-11,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,9,988,Number appears in an example,2026-12-12
-AG-0256,2026-12-11,Benefit answers,Prompt,Date,Medium,Resolved,Closed,9,993,Date appears beside a birth date label,2026-12-14
-AG-0257,2026-12-11,Referral routing,Transcript,Date,Medium,Dismissed,Closed,9,996,Date appears in release notes,2026-12-12
-AG-0259,2026-12-12,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,8,1000,Address appears in a template,2026-12-13
-AG-0260,2026-12-12,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,8,1004,Date appears in release notes,2026-12-14
-AG-0261,2026-12-12,Referral routing,Transcript,Date,Medium,Dismissed,Closed,8,1007,Date appears in release notes,2026-12-13
-AG-0262,2026-12-12,Appeal drafts,Response,Email,Medium,Dismissed,Closed,8,1010,Address appears in a template,2026-12-13
-AG-0263,2026-12-12,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,8,1013,Number appears in an example,2026-12-13
-AG-0264,2026-12-13,Claims summaries,Summary,Email,Medium,Resolved,Closed,7,1018,Email follows a callback request,2026-12-16
-AG-0265,2026-12-13,Claims summaries,Summary,Date,Medium,Resolved,Closed,7,1022,Date appears beside a birth date label,2026-12-15
-AG-0267,2026-12-13,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,7,1027,Phone appears in a callback field,2026-12-15
-AG-0276,2026-12-14,Claims summaries,Summary,Date,Medium,Resolved,Closed,6,1042,Date appears beside a birth date label,2026-12-17
-AG-0277,2026-12-14,Benefit answers,Prompt,Date,Medium,Resolved,Closed,6,1046,Date appears beside a birth date label,2026-12-16
-AG-0284,2026-12-15,Referral routing,Transcript,Date,Medium,Dismissed,Closed,5,1064,Date appears in release notes,2026-12-17
-AG-0287,2026-12-15,Appeal drafts,Response,Date,Medium,Dismissed,Closed,5,1073,Date appears in release notes,2026-12-16
-AG-0292,2026-12-17,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,3,1086,Number appears in an example,2026-12-19
-AG-0298,2026-12-18,Referral routing,Transcript,Date,Medium,Dismissed,Closed,2,1098,Date appears in release notes,2026-12-19
+id,day,received,project,artifact,category,priority,state,owner,age,version,clue,updated
+AG-0076,2026-11-17,2026-11-17,Benefit answers,Prompt,Member ID,High,Confirmed,Project owner,34,292,Value follows a member ID label,2026-11-23
+AG-0114,2026-11-23,2026-11-23,Claims summaries,Summary,Member ID,High,Confirmed,Project owner,28,441,Value follows a member ID label,2026-11-28
+AG-0133,2026-11-25,2026-11-25,Appeal drafts,Response,Member ID,High,Confirmed,Project owner,26,515,Value follows a member ID label,2026-11-30
+AG-0228,2026-12-08,2026-12-08,Referral routing,Transcript,Date,High,Confirmed,Project owner,13,886,Date appears beside a birth date label,2026-12-14
+AG-0247,2026-12-10,2026-12-10,Benefit answers,Prompt,Member ID,High,Confirmed,Project owner,11,959,Value follows a member ID label,2026-12-15
+AG-0279,2026-12-14,2026-12-14,Appeal drafts,Response,Member ID,High,Pending,Unassigned,7,1048,Number appears in a support ticket,2026-12-14
+AG-0282,2026-12-15,2026-12-15,Claims summaries,Summary,Member ID,High,Pending,Unassigned,6,1057,Number appears in a support ticket,2026-12-15
+AG-0283,2026-12-15,2026-12-15,Benefit answers,Prompt,Member ID,High,Confirmed,Project owner,6,1060,Value follows a member ID label,2026-12-16
+AG-0288,2026-12-16,2026-12-16,Benefit answers,Prompt,Member ID,High,Escalated,Privacy lead,5,1076,Number appears in a support ticket,2026-12-17
+AG-0296,2026-12-17,2026-12-17,Appeal drafts,Response,Date,High,Confirmed,Project owner,4,1093,Date appears beside a birth date label,2026-12-19
+AG-0297,2026-12-18,2026-12-18,Claims summaries,Summary,Date,High,Pending,Analyst,3,1095,Date appears beside a birth date label,2026-12-18
+AG-0301,2026-12-18,2026-12-18,Appeal drafts,Response,Member ID,High,Pending,Unassigned,3,1103,Number appears in a support ticket,2026-12-18
+AG-0302,2026-12-19,2026-12-19,Benefit answers,Prompt,Date,High,Pending,Unassigned,2,1104,Date appears beside a birth date label,2026-12-19
+AG-0306,2026-12-19,2026-12-19,Referral routing,Transcript,Member ID,High,Pending,Unassigned,2,1108,Value follows a member ID label,2026-12-19
+AG-0307,2026-12-19,2026-12-19,Referral routing,Transcript,Member ID,High,Pending,Unassigned,2,1109,Number appears in a support ticket,2026-12-19
+AG-0309,2026-12-20,2026-12-20,Benefit answers,Prompt,Date,High,Pending,Unassigned,1,1111,Date appears beside a birth date label,2026-12-20
+AG-0310,2026-12-20,2026-12-20,Appeal drafts,Response,Member ID,High,Pending,Unassigned,1,1112,Value follows a member ID label,2026-12-20
+AG-0312,2026-12-20,2026-12-20,Appeal drafts,Response,Member ID,High,Pending,Unassigned,1,1114,Value follows a member ID label,2026-12-20
+AG-0313,2026-12-20,2026-12-20,Appeal drafts,Response,Date,High,Pending,Unassigned,1,1115,Date appears beside a birth date label,2026-12-20
+IN-20261221-1-001,2026-12-21,2026-12-21,Claims summaries,Summary,Medical record,High,Pending,Unassigned,0,1116,Record number in a referral,2026-12-21
+IN-20261221-1-003,2026-12-21,2026-12-21,Claims summaries,Summary,Policy ID,High,Pending,Unassigned,0,1117,Insurance reference in an appeal,2026-12-21
+IN-20261221-1-005,2026-12-21,2026-12-21,Claims summaries,Summary,Member ID,High,Pending,Unassigned,0,1118,Number appears in a support ticket,2026-12-21
+IN-20261221-3-001,2026-12-21,2026-12-21,Referral routing,Transcript,Patient name,High,Pending,Unassigned,0,1119,Two name tokens after a patient label,2026-12-21
+IN-20261221-3-002,2026-12-21,2026-12-21,Referral routing,Transcript,Address,High,Pending,Unassigned,0,1120,Street address after a home label,2026-12-21
+AG-0057,2026-11-15,2026-11-15,Referral routing,Transcript,Phone,Medium,Confirmed,Project owner,36,221,Phone appears in a callback field,2026-11-20
+AG-0152,2026-11-28,2026-11-28,Benefit answers,Prompt,Phone,Medium,Confirmed,Project owner,23,589,Phone appears in a callback field,2026-12-04
+AG-0209,2026-12-05,2026-12-05,Benefit answers,Prompt,Email,Medium,Confirmed,Project owner,16,809,Email follows a callback request,2026-12-10
+AG-0258,2026-12-12,2026-12-12,Claims summaries,Summary,Date,Medium,Pending,Unassigned,9,997,Date appears in release notes,2026-12-12
+AG-0266,2026-12-13,2026-12-13,Benefit answers,Prompt,Phone,Medium,Pending,Unassigned,8,1023,Phone appears in a callback field,2026-12-13
+AG-0268,2026-12-13,2026-12-13,Benefit answers,Prompt,Email,Medium,Pending,Unassigned,8,1028,Address appears in a template,2026-12-13
+AG-0269,2026-12-13,2026-12-13,Benefit answers,Prompt,Email,Medium,Pending,Unassigned,8,1029,Email follows a callback request,2026-12-13
+AG-0270,2026-12-13,2026-12-13,Referral routing,Transcript,Date,Medium,Pending,Unassigned,8,1030,Date appears in release notes,2026-12-13
+AG-0271,2026-12-13,2026-12-13,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,8,1031,Phone appears in a callback field,2026-12-13
+AG-0272,2026-12-13,2026-12-13,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,8,1032,Number appears in an example,2026-12-13
+AG-0273,2026-12-14,2026-12-14,Claims summaries,Summary,Email,Medium,Pending,Unassigned,7,1033,Address appears in a template,2026-12-14
+AG-0274,2026-12-14,2026-12-14,Claims summaries,Summary,Phone,Medium,Pending,Unassigned,7,1034,Phone appears in a callback field,2026-12-14
+AG-0278,2026-12-14,2026-12-14,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,7,1047,Phone appears in a callback field,2026-12-14
+AG-0281,2026-12-15,2026-12-15,Claims summaries,Summary,Phone,Medium,Confirmed,Project owner,6,1056,Phone appears in a callback field,2026-12-16
+AG-0285,2026-12-15,2026-12-15,Referral routing,Transcript,Phone,Medium,Confirmed,Project owner,6,1067,Phone appears in a callback field,2026-12-16
+AG-0289,2026-12-16,2026-12-16,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,5,1077,Date appears in release notes,2026-12-16
+AG-0290,2026-12-17,2026-12-17,Benefit answers,Prompt,Phone,Medium,Confirmed,Project owner,4,1080,Phone appears in a callback field,2026-12-18
+AG-0291,2026-12-17,2026-12-17,Benefit answers,Prompt,Phone,Medium,Pending,Analyst,4,1082,Number appears in an example,2026-12-17
+AG-0293,2026-12-17,2026-12-17,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,4,1087,Date appears in release notes,2026-12-17
+AG-0294,2026-12-17,2026-12-17,Referral routing,Transcript,Date,Medium,Pending,Unassigned,4,1088,Date appears in release notes,2026-12-17
+AG-0295,2026-12-17,2026-12-17,Appeal drafts,Response,Email,Medium,Pending,Unassigned,4,1089,Email follows a callback request,2026-12-17
+AG-0299,2026-12-18,2026-12-18,Appeal drafts,Response,Email,Medium,Pending,Unassigned,3,1099,Address appears in a template,2026-12-18
+AG-0300,2026-12-18,2026-12-18,Appeal drafts,Response,Phone,Medium,Escalated,Privacy lead,3,1102,Number appears in an example,2026-12-19
+AG-0303,2026-12-19,2026-12-19,Benefit answers,Prompt,Date,Medium,Pending,Unassigned,2,1105,Date appears in release notes,2026-12-19
+AG-0304,2026-12-19,2026-12-19,Benefit answers,Prompt,Email,Medium,Pending,Unassigned,2,1106,Email follows a callback request,2026-12-19
+AG-0305,2026-12-19,2026-12-19,Referral routing,Transcript,Phone,Medium,Pending,Unassigned,2,1107,Number appears in an example,2026-12-19
+AG-0308,2026-12-20,2026-12-20,Claims summaries,Summary,Phone,Medium,Pending,Unassigned,1,1110,Phone appears in a callback field,2026-12-20
+AG-0311,2026-12-20,2026-12-20,Appeal drafts,Response,Email,Medium,Pending,Unassigned,1,1113,Email follows a callback request,2026-12-20
+IN-20261221-3-003,2026-12-21,2026-12-21,Referral routing,Transcript,Provider ID,Medium,Pending,Unassigned,0,1121,Provider reference needs context,2026-12-21
+AG-0001,2026-11-09,2026-11-09,Claims summaries,Summary,Date,High,Resolved,Closed,42,4,Date appears beside a birth date label,2026-11-11
+AG-0010,2026-11-09,2026-11-09,Appeal drafts,Response,Date,High,Resolved,Closed,42,37,Date appears beside a birth date label,2026-11-11
+AG-0011,2026-11-10,2026-11-10,Claims summaries,Summary,Member ID,High,Dismissed,Closed,41,40,Number appears in a support ticket,2026-11-11
+AG-0013,2026-11-10,2026-11-10,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,41,47,Number appears in a support ticket,2026-11-11
+AG-0015,2026-11-10,2026-11-10,Benefit answers,Prompt,Date,High,Resolved,Closed,41,55,Date appears beside a birth date label,2026-11-12
+AG-0019,2026-11-10,2026-11-10,Referral routing,Transcript,Member ID,High,Dismissed,Closed,41,73,Number appears in a support ticket,2026-11-14
+AG-0020,2026-11-10,2026-11-10,Referral routing,Transcript,Member ID,High,Resolved,Closed,41,78,Value follows a member ID label,2026-11-13
+AG-0021,2026-11-10,2026-11-10,Appeal drafts,Response,Date,High,Resolved,Closed,41,82,Date appears beside a birth date label,2026-11-12
+AG-0023,2026-11-11,2026-11-11,Claims summaries,Summary,Date,High,Resolved,Closed,40,89,Date appears beside a birth date label,2026-11-13
+AG-0025,2026-11-11,2026-11-11,Claims summaries,Summary,Member ID,High,Resolved,Closed,40,98,Value follows a member ID label,2026-11-13
+AG-0026,2026-11-11,2026-11-11,Benefit answers,Prompt,Date,High,Resolved,Closed,40,102,Date appears beside a birth date label,2026-11-13
+AG-0029,2026-11-11,2026-11-11,Referral routing,Transcript,Member ID,High,Dismissed,Closed,40,112,Number appears in a support ticket,2026-11-12
+AG-0030,2026-11-11,2026-11-11,Referral routing,Transcript,Member ID,High,Resolved,Closed,40,116,Value follows a member ID label,2026-11-13
+AG-0035,2026-11-12,2026-11-12,Claims summaries,Summary,Member ID,High,Resolved,Closed,39,133,Value follows a member ID label,2026-11-14
+AG-0038,2026-11-12,2026-11-12,Appeal drafts,Response,Member ID,High,Dismissed,Closed,39,146,Number appears in a support ticket,2026-11-16
+AG-0044,2026-11-14,2026-11-14,Claims summaries,Summary,Member ID,High,Dismissed,Closed,37,169,Number appears in a support ticket,2026-11-16
+AG-0048,2026-11-14,2026-11-14,Appeal drafts,Response,Date,High,Resolved,Closed,37,185,Date appears beside a birth date label,2026-11-17
+AG-0049,2026-11-14,2026-11-14,Appeal drafts,Response,Member ID,High,Dismissed,Closed,37,188,Number appears in a support ticket,2026-11-15
+AG-0051,2026-11-15,2026-11-15,Claims summaries,Summary,Member ID,High,Dismissed,Closed,36,195,Number appears in a support ticket,2026-11-16
+AG-0055,2026-11-15,2026-11-15,Benefit answers,Prompt,Date,High,Resolved,Closed,36,210,Date appears beside a birth date label,2026-11-17
+AG-0056,2026-11-15,2026-11-15,Referral routing,Transcript,Member ID,High,Dismissed,Closed,36,214,Number appears in a support ticket,2026-11-17
+AG-0058,2026-11-15,2026-11-15,Referral routing,Transcript,Member ID,High,Resolved,Closed,36,225,Value follows a member ID label,2026-11-17
+AG-0059,2026-11-15,2026-11-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,36,228,Number appears in a support ticket,2026-11-16
+AG-0060,2026-11-15,2026-11-15,Appeal drafts,Response,Member ID,High,Resolved,Closed,36,233,Value follows a member ID label,2026-11-18
+AG-0063,2026-11-15,2026-11-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,36,242,Number appears in a support ticket,2026-11-16
+AG-0064,2026-11-15,2026-11-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,36,246,Number appears in a support ticket,2026-11-17
+AG-0067,2026-11-16,2026-11-16,Referral routing,Transcript,Member ID,High,Dismissed,Closed,35,255,Number appears in a support ticket,2026-11-17
+AG-0070,2026-11-16,2026-11-16,Appeal drafts,Response,Date,High,Resolved,Closed,35,266,Date appears beside a birth date label,2026-11-18
+AG-0071,2026-11-16,2026-11-16,Appeal drafts,Response,Member ID,High,Dismissed,Closed,35,269,Number appears in a support ticket,2026-11-17
+AG-0072,2026-11-16,2026-11-16,Appeal drafts,Response,Member ID,High,Resolved,Closed,35,274,Value follows a member ID label,2026-11-19
+AG-0074,2026-11-17,2026-11-17,Claims summaries,Summary,Member ID,High,Resolved,Closed,34,281,Value follows a member ID label,2026-11-19
+AG-0079,2026-11-18,2026-11-18,Claims summaries,Summary,Member ID,High,Resolved,Closed,33,302,Value follows a member ID label,2026-11-20
+AG-0083,2026-11-18,2026-11-18,Appeal drafts,Response,Member ID,High,Resolved,Closed,33,317,Value follows a member ID label,2026-11-20
+AG-0087,2026-11-19,2026-11-19,Claims summaries,Summary,Date,High,Resolved,Closed,32,334,Date appears beside a birth date label,2026-11-21
+AG-0090,2026-11-19,2026-11-19,Referral routing,Transcript,Date,High,Resolved,Closed,32,346,Date appears beside a birth date label,2026-11-21
+AG-0091,2026-11-19,2026-11-19,Referral routing,Transcript,Date,High,Resolved,Closed,32,350,Date appears beside a birth date label,2026-11-21
+AG-0093,2026-11-20,2026-11-20,Benefit answers,Prompt,Member ID,High,Resolved,Closed,31,358,Value follows a member ID label,2026-11-22
+AG-0095,2026-11-20,2026-11-20,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,31,367,Number appears in a support ticket,2026-11-24
+AG-0096,2026-11-20,2026-11-20,Referral routing,Transcript,Member ID,High,Resolved,Closed,31,372,Value follows a member ID label,2026-11-23
+AG-0097,2026-11-20,2026-11-20,Appeal drafts,Response,Member ID,High,Resolved,Closed,31,376,Value follows a member ID label,2026-11-22
+AG-0100,2026-11-21,2026-11-21,Claims summaries,Summary,Member ID,High,Dismissed,Closed,30,387,Number appears in a support ticket,2026-11-23
+AG-0101,2026-11-21,2026-11-21,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,30,390,Number appears in a support ticket,2026-11-22
+AG-0104,2026-11-21,2026-11-21,Referral routing,Transcript,Member ID,High,Dismissed,Closed,30,401,Number appears in a support ticket,2026-11-23
+AG-0106,2026-11-21,2026-11-21,Referral routing,Transcript,Member ID,High,Dismissed,Closed,30,408,Number appears in a support ticket,2026-11-22
+AG-0107,2026-11-22,2026-11-22,Claims summaries,Summary,Member ID,High,Resolved,Closed,29,412,Value follows a member ID label,2026-11-24
+AG-0109,2026-11-22,2026-11-22,Benefit answers,Prompt,Date,High,Resolved,Closed,29,420,Date appears beside a birth date label,2026-11-24
+AG-0110,2026-11-22,2026-11-22,Referral routing,Transcript,Date,High,Resolved,Closed,29,424,Date appears beside a birth date label,2026-11-24
+AG-0113,2026-11-23,2026-11-23,Claims summaries,Summary,Member ID,High,Dismissed,Closed,28,434,Number appears in a support ticket,2026-11-24
+AG-0115,2026-11-23,2026-11-23,Benefit answers,Prompt,Date,High,Resolved,Closed,28,445,Date appears beside a birth date label,2026-11-25
+AG-0118,2026-11-23,2026-11-23,Appeal drafts,Response,Member ID,High,Dismissed,Closed,28,456,Number appears in a support ticket,2026-11-24
+AG-0122,2026-11-24,2026-11-24,Benefit answers,Prompt,Member ID,High,Resolved,Closed,27,471,Value follows a member ID label,2026-11-26
+AG-0128,2026-11-25,2026-11-25,Referral routing,Transcript,Date,High,Resolved,Closed,26,494,Date appears beside a birth date label,2026-11-28
+AG-0129,2026-11-25,2026-11-25,Appeal drafts,Response,Member ID,High,Dismissed,Closed,26,497,Number appears in a support ticket,2026-11-26
+AG-0130,2026-11-25,2026-11-25,Appeal drafts,Response,Date,High,Resolved,Closed,26,501,Date appears beside a birth date label,2026-11-27
+AG-0132,2026-11-25,2026-11-25,Appeal drafts,Response,Member ID,High,Dismissed,Closed,26,508,Number appears in a support ticket,2026-11-27
+AG-0134,2026-11-26,2026-11-26,Benefit answers,Prompt,Member ID,High,Resolved,Closed,25,519,Value follows a member ID label,2026-11-28
+AG-0139,2026-11-26,2026-11-26,Referral routing,Transcript,Member ID,High,Dismissed,Closed,25,537,Number appears in a support ticket,2026-11-27
+AG-0140,2026-11-26,2026-11-26,Appeal drafts,Response,Member ID,High,Dismissed,Closed,25,541,Number appears in a support ticket,2026-11-28
+AG-0144,2026-11-27,2026-11-27,Claims summaries,Summary,Date,High,Resolved,Closed,24,556,Date appears beside a birth date label,2026-11-30
+AG-0146,2026-11-27,2026-11-27,Referral routing,Transcript,Member ID,High,Dismissed,Closed,24,562,Number appears in a support ticket,2026-11-28
+AG-0148,2026-11-27,2026-11-27,Appeal drafts,Response,Member ID,High,Resolved,Closed,24,570,Value follows a member ID label,2026-11-30
+AG-0149,2026-11-28,2026-11-28,Claims summaries,Summary,Date,High,Resolved,Closed,23,574,Date appears beside a birth date label,2026-11-30
+AG-0153,2026-11-28,2026-11-28,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,23,592,Number appears in a support ticket,2026-11-29
+AG-0157,2026-11-28,2026-11-28,Referral routing,Transcript,Member ID,High,Resolved,Closed,23,607,Value follows a member ID label,2026-11-30
+AG-0158,2026-11-28,2026-11-28,Referral routing,Transcript,Member ID,High,Resolved,Closed,23,611,Value follows a member ID label,2026-11-30
+AG-0159,2026-11-28,2026-11-28,Referral routing,Transcript,Member ID,High,Dismissed,Closed,23,614,Number appears in a support ticket,2026-11-29
+AG-0161,2026-11-28,2026-11-28,Appeal drafts,Response,Member ID,High,Dismissed,Closed,23,622,Number appears in a support ticket,2026-11-29
+AG-0162,2026-11-28,2026-11-28,Appeal drafts,Response,Member ID,High,Resolved,Closed,23,626,Value follows a member ID label,2026-11-30
+AG-0163,2026-11-28,2026-11-28,Appeal drafts,Response,Member ID,High,Dismissed,Closed,23,629,Number appears in a support ticket,2026-11-29
+AG-0166,2026-11-29,2026-11-29,Claims summaries,Summary,Date,High,Resolved,Closed,22,640,Date appears beside a birth date label,2026-12-01
+AG-0167,2026-11-29,2026-11-29,Claims summaries,Summary,Member ID,High,Resolved,Closed,22,644,Value follows a member ID label,2026-12-01
+AG-0168,2026-11-29,2026-11-29,Benefit answers,Prompt,Member ID,High,Resolved,Closed,22,649,Value follows a member ID label,2026-12-02
+AG-0170,2026-11-29,2026-11-29,Benefit answers,Prompt,Member ID,High,Resolved,Closed,22,656,Value follows a member ID label,2026-12-01
+AG-0174,2026-11-29,2026-11-29,Referral routing,Transcript,Date,High,Resolved,Closed,22,674,Date appears beside a birth date label,2026-12-01
+AG-0178,2026-11-30,2026-11-30,Claims summaries,Summary,Member ID,High,Resolved,Closed,21,688,Value follows a member ID label,2026-12-02
+AG-0180,2026-11-30,2026-11-30,Claims summaries,Summary,Member ID,High,Dismissed,Closed,21,696,Number appears in a support ticket,2026-12-02
+AG-0189,2026-12-02,2026-12-02,Claims summaries,Summary,Member ID,High,Dismissed,Closed,19,728,Number appears in a support ticket,2026-12-03
+AG-0191,2026-12-02,2026-12-02,Benefit answers,Prompt,Member ID,High,Resolved,Closed,19,738,Value follows a member ID label,2026-12-04
+AG-0193,2026-12-02,2026-12-02,Referral routing,Transcript,Member ID,High,Resolved,Closed,19,746,Value follows a member ID label,2026-12-04
+AG-0196,2026-12-03,2026-12-03,Claims summaries,Summary,Member ID,High,Resolved,Closed,18,757,Value follows a member ID label,2026-12-06
+AG-0201,2026-12-04,2026-12-04,Benefit answers,Prompt,Member ID,High,Resolved,Closed,17,776,Value follows a member ID label,2026-12-06
+AG-0203,2026-12-04,2026-12-04,Benefit answers,Prompt,Date,High,Resolved,Closed,17,783,Date appears beside a birth date label,2026-12-06
+AG-0205,2026-12-04,2026-12-04,Referral routing,Transcript,Member ID,High,Dismissed,Closed,17,790,Number appears in a support ticket,2026-12-05
+AG-0208,2026-12-05,2026-12-05,Benefit answers,Prompt,Date,High,Resolved,Closed,16,802,Date appears beside a birth date label,2026-12-08
+AG-0211,2026-12-05,2026-12-05,Appeal drafts,Response,Member ID,High,Dismissed,Closed,16,815,Number appears in a support ticket,2026-12-06
+AG-0223,2026-12-07,2026-12-07,Appeal drafts,Response,Member ID,High,Resolved,Closed,14,864,Value follows a member ID label,2026-12-09
+AG-0225,2026-12-07,2026-12-07,Appeal drafts,Response,Member ID,High,Dismissed,Closed,14,871,Number appears in a support ticket,2026-12-08
+AG-0227,2026-12-08,2026-12-08,Claims summaries,Summary,Date,High,Resolved,Closed,13,878,Date appears beside a birth date label,2026-12-10
+AG-0230,2026-12-08,2026-12-08,Referral routing,Transcript,Member ID,High,Dismissed,Closed,13,892,Number appears in a support ticket,2026-12-09
+AG-0232,2026-12-09,2026-12-09,Claims summaries,Summary,Date,High,Resolved,Closed,12,900,Date appears beside a birth date label,2026-12-12
+AG-0233,2026-12-09,2026-12-09,Benefit answers,Prompt,Member ID,High,Dismissed,Closed,12,903,Number appears in a support ticket,2026-12-10
+AG-0235,2026-12-09,2026-12-09,Referral routing,Transcript,Member ID,High,Resolved,Closed,12,910,Value follows a member ID label,2026-12-11
+AG-0238,2026-12-09,2026-12-09,Referral routing,Transcript,Member ID,High,Resolved,Closed,12,922,Value follows a member ID label,2026-12-11
+AG-0240,2026-12-09,2026-12-09,Appeal drafts,Response,Date,High,Resolved,Closed,12,930,Date appears beside a birth date label,2026-12-12
+AG-0245,2026-12-10,2026-12-10,Claims summaries,Summary,Member ID,High,Dismissed,Closed,11,948,Number appears in a support ticket,2026-12-11
+AG-0246,2026-12-10,2026-12-10,Benefit answers,Prompt,Member ID,High,Resolved,Closed,11,952,Value follows a member ID label,2026-12-12
+AG-0251,2026-12-10,2026-12-10,Appeal drafts,Response,Member ID,High,Resolved,Closed,11,975,Value follows a member ID label,2026-12-12
+AG-0256,2026-12-11,2026-12-11,Benefit answers,Prompt,Date,High,Resolved,Closed,10,993,Date appears beside a birth date label,2026-12-14
+AG-0265,2026-12-13,2026-12-13,Claims summaries,Summary,Date,High,Resolved,Closed,8,1022,Date appears beside a birth date label,2026-12-15
+AG-0275,2026-12-14,2026-12-14,Claims summaries,Summary,Member ID,High,Dismissed,Closed,7,1037,Number appears in a support ticket,2026-12-15
+AG-0276,2026-12-14,2026-12-14,Claims summaries,Summary,Date,High,Resolved,Closed,7,1042,Date appears beside a birth date label,2026-12-17
+AG-0277,2026-12-14,2026-12-14,Benefit answers,Prompt,Date,High,Resolved,Closed,7,1046,Date appears beside a birth date label,2026-12-16
+AG-0280,2026-12-14,2026-12-14,Appeal drafts,Response,Member ID,High,Resolved,Closed,7,1053,Value follows a member ID label,2026-12-17
+AG-0286,2026-12-15,2026-12-15,Appeal drafts,Response,Member ID,High,Dismissed,Closed,6,1070,Number appears in a support ticket,2026-12-16
+AG-0002,2026-11-09,2026-11-09,Claims summaries,Summary,Phone,Medium,Resolved,Closed,42,8,Phone appears in a callback field,2026-11-11
+AG-0003,2026-11-09,2026-11-09,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,42,11,Number appears in an example,2026-11-10
+AG-0004,2026-11-09,2026-11-09,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,42,16,Phone appears in a callback field,2026-11-12
+AG-0005,2026-11-09,2026-11-09,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,42,19,Number appears in an example,2026-11-10
+AG-0006,2026-11-09,2026-11-09,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,42,22,Number appears in an example,2026-11-10
+AG-0007,2026-11-09,2026-11-09,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,42,25,Date appears in release notes,2026-11-10
+AG-0008,2026-11-09,2026-11-09,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,42,30,Phone appears in a callback field,2026-11-12
+AG-0009,2026-11-09,2026-11-09,Appeal drafts,Response,Date,Medium,Dismissed,Closed,42,33,Date appears in release notes,2026-11-10
+AG-0012,2026-11-10,2026-11-10,Claims summaries,Summary,Date,Medium,Dismissed,Closed,41,44,Date appears in release notes,2026-11-12
+AG-0014,2026-11-10,2026-11-10,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,41,51,Phone appears in a callback field,2026-11-12
+AG-0016,2026-11-10,2026-11-10,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,41,59,Number appears in an example,2026-11-12
+AG-0017,2026-11-10,2026-11-10,Referral routing,Transcript,Phone,Medium,Resolved,Closed,41,63,Phone appears in a callback field,2026-11-12
+AG-0018,2026-11-10,2026-11-10,Referral routing,Transcript,Email,Medium,Resolved,Closed,41,67,Email follows a callback request,2026-11-12
+AG-0022,2026-11-10,2026-11-10,Appeal drafts,Response,Date,Medium,Dismissed,Closed,41,85,Date appears in release notes,2026-11-11
+AG-0024,2026-11-11,2026-11-11,Claims summaries,Summary,Email,Medium,Resolved,Closed,40,94,Email follows a callback request,2026-11-14
+AG-0027,2026-11-11,2026-11-11,Referral routing,Transcript,Date,Medium,Dismissed,Closed,40,105,Date appears in release notes,2026-11-12
+AG-0028,2026-11-11,2026-11-11,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,40,109,Number appears in an example,2026-11-13
+AG-0031,2026-11-11,2026-11-11,Appeal drafts,Response,Date,Medium,Dismissed,Closed,40,119,Date appears in release notes,2026-11-12
+AG-0032,2026-11-11,2026-11-11,Appeal drafts,Response,Email,Medium,Dismissed,Closed,40,123,Address appears in a template,2026-11-13
+AG-0033,2026-11-11,2026-11-11,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,40,126,Number appears in an example,2026-11-12
+AG-0034,2026-11-11,2026-11-11,Appeal drafts,Response,Date,Medium,Dismissed,Closed,40,129,Date appears in release notes,2026-11-12
+AG-0036,2026-11-12,2026-11-12,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,39,137,Address appears in a template,2026-11-14
+AG-0037,2026-11-12,2026-11-12,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,39,140,Number appears in an example,2026-11-13
+AG-0039,2026-11-12,2026-11-12,Appeal drafts,Response,Phone,Medium,Resolved,Closed,39,150,Phone appears in a callback field,2026-11-14
+AG-0040,2026-11-13,2026-11-13,Claims summaries,Summary,Email,Medium,Dismissed,Closed,38,154,Address appears in a template,2026-11-15
+AG-0041,2026-11-13,2026-11-13,Claims summaries,Summary,Email,Medium,Resolved,Closed,38,158,Email follows a callback request,2026-11-15
+AG-0042,2026-11-13,2026-11-13,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,38,161,Number appears in an example,2026-11-14
+AG-0043,2026-11-13,2026-11-13,Appeal drafts,Response,Email,Medium,Resolved,Closed,38,165,Email follows a callback request,2026-11-15
+AG-0045,2026-11-14,2026-11-14,Claims summaries,Summary,Email,Medium,Resolved,Closed,37,173,Email follows a callback request,2026-11-16
+AG-0046,2026-11-14,2026-11-14,Referral routing,Transcript,Phone,Medium,Resolved,Closed,37,177,Phone appears in a callback field,2026-11-16
+AG-0047,2026-11-14,2026-11-14,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,37,180,Number appears in an example,2026-11-15
+AG-0050,2026-11-15,2026-11-15,Claims summaries,Summary,Phone,Medium,Resolved,Closed,36,192,Phone appears in a callback field,2026-11-17
+AG-0052,2026-11-15,2026-11-15,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,36,199,Number appears in an example,2026-11-17
+AG-0053,2026-11-15,2026-11-15,Benefit answers,Prompt,Email,Medium,Resolved,Closed,36,203,Email follows a callback request,2026-11-17
+AG-0054,2026-11-15,2026-11-15,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,36,206,Address appears in a template,2026-11-16
+AG-0061,2026-11-15,2026-11-15,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,36,236,Number appears in an example,2026-11-16
+AG-0062,2026-11-15,2026-11-15,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,36,239,Number appears in an example,2026-11-16
+AG-0065,2026-11-16,2026-11-16,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,35,249,Number appears in an example,2026-11-17
+AG-0066,2026-11-16,2026-11-16,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,35,252,Number appears in an example,2026-11-17
+AG-0068,2026-11-16,2026-11-16,Referral routing,Transcript,Date,Medium,Dismissed,Closed,35,259,Date appears in release notes,2026-11-18
+AG-0069,2026-11-16,2026-11-16,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,35,262,Number appears in an example,2026-11-17
+AG-0073,2026-11-16,2026-11-16,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,35,277,Number appears in an example,2026-11-17
+AG-0075,2026-11-17,2026-11-17,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,34,284,Date appears in release notes,2026-11-18
+AG-0077,2026-11-18,2026-11-18,Claims summaries,Summary,Date,Medium,Dismissed,Closed,33,295,Date appears in release notes,2026-11-19
+AG-0078,2026-11-18,2026-11-18,Claims summaries,Summary,Email,Medium,Dismissed,Closed,33,298,Address appears in a template,2026-11-19
+AG-0080,2026-11-18,2026-11-18,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,33,306,Date appears in release notes,2026-11-20
+AG-0081,2026-11-18,2026-11-18,Referral routing,Transcript,Email,Medium,Dismissed,Closed,33,309,Address appears in a template,2026-11-19
+AG-0082,2026-11-18,2026-11-18,Appeal drafts,Response,Phone,Medium,Resolved,Closed,33,313,Phone appears in a callback field,2026-11-20
+AG-0084,2026-11-18,2026-11-18,Appeal drafts,Response,Email,Medium,Resolved,Closed,33,322,Email follows a callback request,2026-11-21
+AG-0085,2026-11-19,2026-11-19,Claims summaries,Summary,Email,Medium,Resolved,Closed,32,326,Email follows a callback request,2026-11-21
+AG-0086,2026-11-19,2026-11-19,Claims summaries,Summary,Email,Medium,Resolved,Closed,32,330,Email follows a callback request,2026-11-21
+AG-0088,2026-11-19,2026-11-19,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,32,339,Phone appears in a callback field,2026-11-22
+AG-0089,2026-11-19,2026-11-19,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,32,342,Number appears in an example,2026-11-20
+AG-0092,2026-11-19,2026-11-19,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,32,354,Number appears in an example,2026-11-21
+AG-0094,2026-11-20,2026-11-20,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,31,361,Address appears in a template,2026-11-21
+AG-0098,2026-11-20,2026-11-20,Appeal drafts,Response,Date,Medium,Dismissed,Closed,31,379,Date appears in release notes,2026-11-21
+AG-0099,2026-11-20,2026-11-20,Appeal drafts,Response,Email,Medium,Resolved,Closed,31,383,Email follows a callback request,2026-11-22
+AG-0102,2026-11-21,2026-11-21,Benefit answers,Prompt,Email,Medium,Resolved,Closed,30,394,Email follows a callback request,2026-11-23
+AG-0103,2026-11-21,2026-11-21,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,30,397,Number appears in an example,2026-11-22
+AG-0105,2026-11-21,2026-11-21,Referral routing,Transcript,Phone,Medium,Resolved,Closed,30,405,Phone appears in a callback field,2026-11-23
+AG-0108,2026-11-22,2026-11-22,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,29,416,Address appears in a template,2026-11-24
+AG-0111,2026-11-22,2026-11-22,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,29,427,Number appears in an example,2026-11-23
+AG-0112,2026-11-22,2026-11-22,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,29,431,Number appears in an example,2026-11-24
+AG-0116,2026-11-23,2026-11-23,Referral routing,Transcript,Date,Medium,Dismissed,Closed,28,449,Date appears in release notes,2026-11-25
+AG-0117,2026-11-23,2026-11-23,Referral routing,Transcript,Email,Medium,Resolved,Closed,28,453,Email follows a callback request,2026-11-25
+AG-0119,2026-11-24,2026-11-24,Claims summaries,Summary,Date,Medium,Dismissed,Closed,27,459,Date appears in release notes,2026-11-25
+AG-0120,2026-11-24,2026-11-24,Claims summaries,Summary,Phone,Medium,Resolved,Closed,27,464,Phone appears in a callback field,2026-11-27
+AG-0121,2026-11-24,2026-11-24,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,27,467,Address appears in a template,2026-11-25
+AG-0123,2026-11-24,2026-11-24,Appeal drafts,Response,Email,Medium,Resolved,Closed,27,475,Email follows a callback request,2026-11-26
+AG-0124,2026-11-25,2026-11-25,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,26,479,Date appears in release notes,2026-11-27
+AG-0125,2026-11-25,2026-11-25,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,26,482,Number appears in an example,2026-11-26
+AG-0126,2026-11-25,2026-11-25,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,26,485,Address appears in a template,2026-11-26
+AG-0127,2026-11-25,2026-11-25,Referral routing,Transcript,Email,Medium,Resolved,Closed,26,489,Email follows a callback request,2026-11-27
+AG-0131,2026-11-25,2026-11-25,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,26,504,Number appears in an example,2026-11-26
+AG-0135,2026-11-26,2026-11-26,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,25,523,Phone appears in a callback field,2026-11-28
+AG-0136,2026-11-26,2026-11-26,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,25,527,Address appears in a template,2026-11-28
+AG-0137,2026-11-26,2026-11-26,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,25,531,Phone appears in a callback field,2026-11-28
+AG-0138,2026-11-26,2026-11-26,Referral routing,Transcript,Date,Medium,Dismissed,Closed,25,534,Date appears in release notes,2026-11-27
+AG-0141,2026-11-26,2026-11-26,Appeal drafts,Response,Date,Medium,Dismissed,Closed,25,544,Date appears in release notes,2026-11-27
+AG-0142,2026-11-26,2026-11-26,Appeal drafts,Response,Phone,Medium,Resolved,Closed,25,548,Phone appears in a callback field,2026-11-28
+AG-0143,2026-11-27,2026-11-27,Claims summaries,Summary,Date,Medium,Dismissed,Closed,24,551,Date appears in release notes,2026-11-28
+AG-0145,2026-11-27,2026-11-27,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,24,559,Address appears in a template,2026-11-28
+AG-0147,2026-11-27,2026-11-27,Referral routing,Transcript,Email,Medium,Dismissed,Closed,24,565,Address appears in a template,2026-11-28
+AG-0150,2026-11-28,2026-11-28,Claims summaries,Summary,Phone,Medium,Resolved,Closed,23,578,Phone appears in a callback field,2026-11-30
+AG-0151,2026-11-28,2026-11-28,Claims summaries,Summary,Date,Medium,Dismissed,Closed,23,581,Date appears in release notes,2026-11-29
+AG-0154,2026-11-28,2026-11-28,Referral routing,Transcript,Date,Medium,Dismissed,Closed,23,595,Date appears in release notes,2026-11-29
+AG-0155,2026-11-28,2026-11-28,Referral routing,Transcript,Email,Medium,Dismissed,Closed,23,598,Address appears in a template,2026-11-29
+AG-0156,2026-11-28,2026-11-28,Referral routing,Transcript,Email,Medium,Resolved,Closed,23,603,Email follows a callback request,2026-12-01
+AG-0160,2026-11-28,2026-11-28,Appeal drafts,Response,Phone,Medium,Resolved,Closed,23,619,Phone appears in a callback field,2026-12-01
+AG-0164,2026-11-29,2026-11-29,Claims summaries,Summary,Email,Medium,Dismissed,Closed,22,633,Address appears in a template,2026-12-01
+AG-0165,2026-11-29,2026-11-29,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,22,636,Number appears in an example,2026-11-30
+AG-0169,2026-11-29,2026-11-29,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,22,652,Address appears in a template,2026-11-30
+AG-0171,2026-11-29,2026-11-29,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,22,662,Number appears in an example,2026-12-03
+AG-0172,2026-11-29,2026-11-29,Referral routing,Transcript,Date,Medium,Dismissed,Closed,22,666,Date appears in release notes,2026-12-01
+AG-0173,2026-11-29,2026-11-29,Referral routing,Transcript,Email,Medium,Resolved,Closed,22,670,Email follows a callback request,2026-12-01
+AG-0175,2026-11-29,2026-11-29,Appeal drafts,Response,Email,Medium,Dismissed,Closed,22,677,Address appears in a template,2026-11-30
+AG-0176,2026-11-30,2026-11-30,Claims summaries,Summary,Email,Medium,Dismissed,Closed,21,681,Address appears in a template,2026-12-02
+AG-0177,2026-11-30,2026-11-30,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,21,684,Number appears in an example,2026-12-01
+AG-0179,2026-11-30,2026-11-30,Claims summaries,Summary,Email,Medium,Resolved,Closed,21,692,Email follows a callback request,2026-12-02
+AG-0181,2026-11-30,2026-11-30,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,21,699,Address appears in a template,2026-12-01
+AG-0182,2026-11-30,2026-11-30,Benefit answers,Prompt,Email,Medium,Resolved,Closed,21,703,Email follows a callback request,2026-12-02
+AG-0183,2026-11-30,2026-11-30,Referral routing,Transcript,Date,Medium,Dismissed,Closed,21,706,Date appears in release notes,2026-12-01
+AG-0184,2026-12-01,2026-12-01,Claims summaries,Summary,Date,Medium,Dismissed,Closed,20,710,Date appears in release notes,2026-12-03
+AG-0185,2026-12-01,2026-12-01,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,20,713,Number appears in an example,2026-12-02
+AG-0186,2026-12-01,2026-12-01,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,20,716,Number appears in an example,2026-12-02
+AG-0187,2026-12-01,2026-12-01,Referral routing,Transcript,Email,Medium,Resolved,Closed,20,720,Email follows a callback request,2026-12-03
+AG-0188,2026-12-02,2026-12-02,Claims summaries,Summary,Email,Medium,Resolved,Closed,19,725,Email follows a callback request,2026-12-05
+AG-0190,2026-12-02,2026-12-02,Claims summaries,Summary,Email,Medium,Dismissed,Closed,19,734,Address appears in a template,2026-12-06
+AG-0192,2026-12-02,2026-12-02,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,19,742,Address appears in a template,2026-12-04
+AG-0194,2026-12-02,2026-12-02,Appeal drafts,Response,Email,Medium,Dismissed,Closed,19,749,Address appears in a template,2026-12-03
+AG-0195,2026-12-03,2026-12-03,Claims summaries,Summary,Date,Medium,Dismissed,Closed,18,752,Date appears in release notes,2026-12-04
+AG-0197,2026-12-03,2026-12-03,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,18,760,Number appears in an example,2026-12-04
+AG-0198,2026-12-03,2026-12-03,Referral routing,Transcript,Phone,Medium,Resolved,Closed,18,764,Phone appears in a callback field,2026-12-05
+AG-0199,2026-12-03,2026-12-03,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,18,767,Number appears in an example,2026-12-04
+AG-0200,2026-12-04,2026-12-04,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,17,772,Phone appears in a callback field,2026-12-07
+AG-0202,2026-12-04,2026-12-04,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,17,779,Date appears in release notes,2026-12-05
+AG-0204,2026-12-04,2026-12-04,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,17,787,Number appears in an example,2026-12-06
+AG-0206,2026-12-05,2026-12-05,Claims summaries,Summary,Phone,Medium,Resolved,Closed,16,794,Phone appears in a callback field,2026-12-07
+AG-0207,2026-12-05,2026-12-05,Claims summaries,Summary,Date,Medium,Dismissed,Closed,16,797,Date appears in release notes,2026-12-06
+AG-0210,2026-12-05,2026-12-05,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,16,812,Number appears in an example,2026-12-06
+AG-0212,2026-12-05,2026-12-05,Appeal drafts,Response,Phone,Medium,Resolved,Closed,16,820,Phone appears in a callback field,2026-12-08
+AG-0213,2026-12-06,2026-12-06,Claims summaries,Summary,Phone,Medium,Resolved,Closed,15,824,Phone appears in a callback field,2026-12-08
+AG-0214,2026-12-06,2026-12-06,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,15,828,Phone appears in a callback field,2026-12-08
+AG-0215,2026-12-06,2026-12-06,Appeal drafts,Response,Phone,Medium,Resolved,Closed,15,832,Phone appears in a callback field,2026-12-08
+AG-0216,2026-12-06,2026-12-06,Appeal drafts,Response,Email,Medium,Resolved,Closed,15,837,Email follows a callback request,2026-12-09
+AG-0217,2026-12-06,2026-12-06,Appeal drafts,Response,Phone,Medium,Resolved,Closed,15,841,Phone appears in a callback field,2026-12-08
+AG-0218,2026-12-06,2026-12-06,Appeal drafts,Response,Date,Medium,Dismissed,Closed,15,844,Date appears in release notes,2026-12-07
+AG-0219,2026-12-06,2026-12-06,Appeal drafts,Response,Email,Medium,Resolved,Closed,15,848,Email follows a callback request,2026-12-08
+AG-0220,2026-12-07,2026-12-07,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,14,853,Phone appears in a callback field,2026-12-10
+AG-0221,2026-12-07,2026-12-07,Referral routing,Transcript,Email,Medium,Resolved,Closed,14,857,Email follows a callback request,2026-12-09
+AG-0222,2026-12-07,2026-12-07,Referral routing,Transcript,Email,Medium,Dismissed,Closed,14,860,Address appears in a template,2026-12-08
+AG-0224,2026-12-07,2026-12-07,Appeal drafts,Response,Email,Medium,Dismissed,Closed,14,868,Address appears in a template,2026-12-09
+AG-0226,2026-12-08,2026-12-08,Claims summaries,Summary,Date,Medium,Dismissed,Closed,13,874,Date appears in release notes,2026-12-09
+AG-0229,2026-12-08,2026-12-08,Referral routing,Transcript,Phone,Medium,Dismissed,Closed,13,889,Number appears in an example,2026-12-09
+AG-0231,2026-12-09,2026-12-09,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,12,895,Number appears in an example,2026-12-10
+AG-0234,2026-12-09,2026-12-09,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,12,906,Address appears in a template,2026-12-10
+AG-0236,2026-12-09,2026-12-09,Referral routing,Transcript,Phone,Medium,Resolved,Closed,12,915,Phone appears in a callback field,2026-12-12
+AG-0237,2026-12-09,2026-12-09,Referral routing,Transcript,Email,Medium,Dismissed,Closed,12,918,Address appears in a template,2026-12-10
+AG-0239,2026-12-09,2026-12-09,Appeal drafts,Response,Email,Medium,Dismissed,Closed,12,925,Address appears in a template,2026-12-10
+AG-0241,2026-12-09,2026-12-09,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,12,933,Number appears in an example,2026-12-10
+AG-0242,2026-12-09,2026-12-09,Appeal drafts,Response,Email,Medium,Dismissed,Closed,12,936,Address appears in a template,2026-12-10
+AG-0243,2026-12-09,2026-12-09,Appeal drafts,Response,Phone,Medium,Resolved,Closed,12,940,Phone appears in a callback field,2026-12-11
+AG-0244,2026-12-10,2026-12-10,Claims summaries,Summary,Phone,Medium,Resolved,Closed,11,945,Phone appears in a callback field,2026-12-13
+AG-0248,2026-12-10,2026-12-10,Referral routing,Transcript,Phone,Medium,Resolved,Closed,11,964,Phone appears in a callback field,2026-12-13
+AG-0249,2026-12-10,2026-12-10,Referral routing,Transcript,Email,Medium,Dismissed,Closed,11,967,Address appears in a template,2026-12-11
+AG-0250,2026-12-10,2026-12-10,Appeal drafts,Response,Email,Medium,Resolved,Closed,11,971,Email follows a callback request,2026-12-12
+AG-0252,2026-12-11,2026-12-11,Claims summaries,Summary,Phone,Medium,Dismissed,Closed,10,979,Number appears in an example,2026-12-13
+AG-0253,2026-12-11,2026-12-11,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,10,982,Number appears in an example,2026-12-12
+AG-0254,2026-12-11,2026-12-11,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,10,985,Address appears in a template,2026-12-12
+AG-0255,2026-12-11,2026-12-11,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,10,988,Number appears in an example,2026-12-12
+AG-0257,2026-12-11,2026-12-11,Referral routing,Transcript,Date,Medium,Dismissed,Closed,10,996,Date appears in release notes,2026-12-12
+AG-0259,2026-12-12,2026-12-12,Benefit answers,Prompt,Email,Medium,Dismissed,Closed,9,1000,Address appears in a template,2026-12-13
+AG-0260,2026-12-12,2026-12-12,Benefit answers,Prompt,Date,Medium,Dismissed,Closed,9,1004,Date appears in release notes,2026-12-14
+AG-0261,2026-12-12,2026-12-12,Referral routing,Transcript,Date,Medium,Dismissed,Closed,9,1007,Date appears in release notes,2026-12-13
+AG-0262,2026-12-12,2026-12-12,Appeal drafts,Response,Email,Medium,Dismissed,Closed,9,1010,Address appears in a template,2026-12-13
+AG-0263,2026-12-12,2026-12-12,Appeal drafts,Response,Phone,Medium,Dismissed,Closed,9,1013,Number appears in an example,2026-12-13
+AG-0264,2026-12-13,2026-12-13,Claims summaries,Summary,Email,Medium,Resolved,Closed,8,1018,Email follows a callback request,2026-12-16
+AG-0267,2026-12-13,2026-12-13,Benefit answers,Prompt,Phone,Medium,Resolved,Closed,8,1027,Phone appears in a callback field,2026-12-15
+AG-0284,2026-12-15,2026-12-15,Referral routing,Transcript,Date,Medium,Dismissed,Closed,6,1064,Date appears in release notes,2026-12-17
+AG-0287,2026-12-15,2026-12-15,Appeal drafts,Response,Date,Medium,Dismissed,Closed,6,1073,Date appears in release notes,2026-12-16
+AG-0292,2026-12-17,2026-12-17,Benefit answers,Prompt,Phone,Medium,Dismissed,Closed,4,1086,Number appears in an example,2026-12-19
+AG-0298,2026-12-18,2026-12-18,Referral routing,Transcript,Date,Medium,Dismissed,Closed,3,1098,Date appears in release notes,2026-12-19

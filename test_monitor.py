@@ -113,7 +113,7 @@ class ReviewTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             export(self.db, Path(folder))
             files = list(Path(folder).iterdir())
-            self.assertEqual(len(files), 9)
+            self.assertEqual(len(files), 12)
             for file in files:
                 content = file.read_text(encoding="utf-8")
                 for sample, _ in SAMPLES:

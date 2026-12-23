@@ -19,10 +19,10 @@ def chart(data):
     parts.append('<text x="1020" text-anchor="end" y="173" fill="#ffbf83" font-size="15">Orange indicates incomplete coverage</text>')
     scale = 103 / max(d["alerts"] for d in data["daily"])
     for i, day in enumerate(data["daily"]):
-        x = 38 + i * 23.5
+        x = 38 + i * (980 / len(data["daily"]))
         h = round(day["alerts"] * scale)
         color = "#ffb777" if day["complete"] < day["expected"] else "#57c9ba"
-        parts.append(f'<rect x="{x}" y="{296-h}" width="16" height="{h}" rx="3" fill="{color}"/>')
-        if i % 7 == 0:
+        parts.append(f'<rect x="{x}" y="{296-h}" width="{min(16, 700 / len(data["daily"])):.2f}" height="{h}" rx="3" fill="{color}"/>')
+        if i % max(7, len(data["daily"]) // 6) == 0 and x < 980:
             parts.append(f'<text x="{x}" y="322" font-size="14" fill="#c2d5df">{day["period"][5:]}</text>')
     return "".join(parts) + "</g></svg>\n"

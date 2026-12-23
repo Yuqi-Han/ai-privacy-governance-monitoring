@@ -7,7 +7,9 @@ import webbrowser
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 from figure import chart
-from monitor import ACTIONS, CUTOFF, ROOT, connect, metrics, record, seed
+from intake import ingest
+from performance import summarize
+from monitor import ACTIONS, ROOT, connect, metrics, record, seed
 
 
 def rows(db, sql):
@@ -17,7 +19,7 @@ def rows(db, sql):
 def snapshot(db):
     data = {p: metrics(db, p) for p in ("daily", "weekly", "monthly", "project", "all")}
     data["cases"] = rows(db, """
-        SELECT q.id, q.day, q.project, p.artifact, q.category, q.priority,
+        SELECT q.id, q.day, q.received, q.project, p.artifact, q.category, q.priority,
                q.state, q.owner, q.age, q.version, q.clue, q.updated
         FROM queue q JOIN projects p USING(project)
         ORDER BY state IN ('Resolved','Dismissed'), priority, age DESC, id
@@ -30,12 +32,20 @@ def snapshot(db):
         LEFT JOIN alerts a ON a.project=b.project AND a.day=b.day
         GROUP BY b.day,b.project ORDER BY b.day DESC,b.project
     """)
+    for name in ("service", "backlog"):
+        data[name] = rows(db, (ROOT / f"sql/{name}.sql").read_text(encoding="utf-8"))
+    data["performance"] = []
+    for team in ["All"] + [r["period"] for r in data["project"]]:
+        cohort = [r for r in data["service"] if team == "All" or r["project"] == team]
+        data["performance"].append(dict(project=team, **summarize(cohort)))
+    data["receipts"] = rows(db, """SELECT day, project, received, prior, status
+        FROM receipts ORDER BY received, rowid""")
     return data
 
 
 def page(data, token=""):
     html = (ROOT / "web/index.html").read_text(encoding="utf-8")
-    payload = json.dumps(dict(data, token=token, actions=ACTIONS, cutoff=CUTOFF.isoformat()))
+    payload = json.dumps(dict(data, token=token, actions=ACTIONS, cutoff=data["daily"][-1]["period"]))
     return html.replace("__DATA__", payload.replace("<", r"\u003c")).encode()
 
 
@@ -43,7 +53,7 @@ def export(db, folder):
     folder.mkdir(exist_ok=True, parents=True)
     data = snapshot(db)
     for name, records in data.items():
-        if name == "all":
+        if name == "all" or not records:
             continue
         with (folder / f"{name}.csv").open("w", newline="", encoding="utf-8") as stream:
             writer = csv.DictWriter(stream, fieldnames=records[0], lineterminator="\n")
@@ -104,13 +114,21 @@ if __name__ == "__main__":
     parser.add_argument("--serve", action="store_true", help="Review synthetic cases locally")
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--export", action="store_true", help="Export local decisions to work/reports")
+    parser.add_argument("--ingest", metavar="CSV", help="Apply one synthetic scenario file")
     args = parser.parse_args()
-    local = args.serve or args.export
+    local = args.serve or args.export or args.ingest
     work = ROOT / "work"
     if local:
         work.mkdir(exist_ok=True)
     db = connect(work / "review.sqlite" if local else ":memory:")
     seed(db)
+    try:
+        ingest(db, ROOT / "examples/day43.csv")
+        if args.ingest:
+            count, skipped = ingest(db, args.ingest)
+            print(f"Accepted {count} batches. Skipped {skipped} exact replays.")
+    except (ValueError, csv.Error, OSError) as exc:
+        parser.error(str(exc))
     if args.serve:
         serve(db, not args.no_browser)
     else:

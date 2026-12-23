@@ -1,0 +1,6 @@
+project,cases,decided,met,overdue,sla_pct,mean_review_days,median_closure_days,escalated_pct,reopened_pct,age_0_2,age_3_7,age_8_plus
+All,319,279,252,23,83.4,1.25,2.0,26.0,4.7,18,20,15
+Appeal drafts,81,72,62,3,82.7,1.25,2.0,25.9,2.8,4,6,1
+Benefit answers,87,76,72,8,85.7,1.26,2.0,28.7,8.1,4,6,7
+Claims summaries,74,65,58,5,82.9,1.29,2,28.4,3.1,4,5,2
+Referral routing,77,66,60,7,82.2,1.21,2,20.8,4.6,6,3,5
