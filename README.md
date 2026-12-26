@@ -1,5 +1,7 @@
 # AI Privacy & Governance Monitoring System
 
+[**Open the read-only dashboard**](https://yuqi-han.github.io/ai-privacy-governance-monitoring/) · [Healthcare portfolio](https://github.com/Yuqi-Han)
+
 A healthcare privacy analyst has two queues to investigate. Which AI workflows failed to report, and which potential identifiers still need a decision? This independent Python and SQLite project follows both from scheduled delivery through review and remediation.
 
 **Explore the demo** · [Download main](https://github.com/Yuqi-Han/ai-privacy-governance-monitoring/archive/refs/heads/main.zip) · [Review guide](docs/runbook.md) · [SQL definitions](docs/metrics.md) · [Automated checks](https://github.com/Yuqi-Han/ai-privacy-governance-monitoring/actions/workflows/checks.yml)
