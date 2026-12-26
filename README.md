@@ -1,6 +1,6 @@
 # AI Privacy & Governance Monitoring System
 
-[**Open the read-only dashboard**](https://yuqi-han.github.io/ai-privacy-governance-monitoring/) · [Healthcare portfolio](https://github.com/Yuqi-Han)
+[Yuqi Han](https://github.com/Yuqi-Han) · **02 / Privacy operations** · Synthetic study · [Read-only demo](https://yuqi-han.github.io/ai-privacy-governance-monitoring/)
 
 A healthcare privacy analyst has two queues to investigate. Which AI workflows failed to report, and which potential identifiers still need a decision? This independent Python and SQLite project follows both from scheduled delivery through review and remediation.
 
@@ -8,7 +8,19 @@ A healthcare privacy analyst has two queues to investigate. Which AI workflows f
 
 Extract the archive and open **reports/index.html** in a browser. The offline dashboard includes searchable cases, evidence summaries, history and performance reports. To record a decision, double-click **START.bat** on Windows or run `python run.py --serve` with Python 3.10+. The app runs locally with the Python standard library.
 
+## Dashboard walkthrough
+
+Compare **Batch coverage** with **Case queue** and **Review performance**. Five scheduled batches have unknown results. Exclude them from any claim of zero alerts.
+
+[![AI privacy walkthrough, with numbered steps and captions](https://raw.githubusercontent.com/Yuqi-Han/Yuqi-Han/main/assets/p2.gif)](https://yuqi-han.github.io/ai-privacy-governance-monitoring/)
+
+<details>
+<summary>Static preview</summary>
+
 ![Coverage, intake volume and open work across four fictional healthcare AI workflows](docs/images/overview.png)
+
+</details>
+
 
 ## What I would investigate first
 
@@ -70,3 +82,9 @@ flowchart TD
 All workflows, thresholds, reviewer roles and outcomes are fictional. The initial history is scripted. Nine categories of rule-based signals illustrate triage in AI prompts, responses, transcripts and summaries. This demo does not train a model, process customer records, authenticate reviewers or certify compliance. The reviewed dismissal share is not a classifier false positive rate. Use only the documented scenario codes.
 
 [Release notes](docs/v2.md) · [Run locally or publish a static copy](docs/runbook.md)
+
+---
+
+**Related studies** · [Quality & masking](https://github.com/Yuqi-Han/healthcare-data-quality-framework) · [Data catalog](https://github.com/Yuqi-Han/healthcare-data-governance-catalog) · [Responsible AI](https://github.com/Yuqi-Han/healthcare-responsible-ai-analytics)
+
+[Back to Yuqi Han’s portfolio](https://github.com/Yuqi-Han)
